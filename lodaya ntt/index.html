@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorong Budaya Nusa Tenggara Timur — Ensiklopedia Budaya & Wisata NTT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ikat: {
+                            terracotta: '#9B2226',
+                            maroon: '#6B141A',
+                            saffron: '#CA6702',
+                            gold: '#E9D8A6',
+                            cream: '#FAF6EE',
+                            earth: '#3D2314',
+                            flores: '#005F73',
+                            teal: '#0A9396',
+                            sand: '#F3EAD8'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Cinzel Decorative"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF6EE;
+            color: #2B180E;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Pola Geometris Tenun Ikat NTT */
+        .ikat-border-top {
+            height: 18px;
+            background-color: #6B141A;
+            background-image: url("data:image/svg+xml,%3Csvg width='48' height='18' viewBox='0 0 48 18' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 9 L12 0 L24 9 L12 18 Z' fill='%23CA6702'/%3E%3Cpath d='M12 4 L18 9 L12 14 L6 9 Z' fill='%23E9D8A6'/%3E%3Cpath d='M24 9 L36 0 L48 9 L36 18 Z' fill='%23005F73'/%3E%3Cpath d='M36 4 L42 9 L36 14 L30 9 Z' fill='%23E9D8A6'/%3E%3Ccircle cx='24' cy='9' r='2' fill='%23FAF6EE'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+
+        .ikat-pattern-bg {
+            background-color: #6B141A;
+            background-image: radial-gradient(rgba(233, 216, 166, 0.14) 1.5px, transparent 1.5px),
+                              radial-gradient(rgba(202, 103, 2, 0.15) 1.5px, #6B141A 1.5px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(107, 20, 26, 0.14), 0 8px 10px -6px rgba(107, 20, 26, 0.08);
+        }
+
+        /* Custom Scrollbar untuk Navigasi Tab */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Animasi Dawai Sasando */
+        @keyframes stringVibrate {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-3px); }
+            50% { transform: translateX(3px); }
+            75% { transform: translateX(-2px); }
+            100% { transform: translateX(0); }
+        }
+        .vibrate {
+            animation: stringVibrate 0.25s ease-in-out;
+        }
+
+        /* Animasi Modal */
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.95) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-animate {
+            animation: modalFadeIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-ikat-saffron selection:text-white">
+
+    <!-- Ornamen Tenun Atas -->
+    <div class="ikat-border-top w-full sticky top-0 z-50 shadow-md"></div>
+
+    <!-- Header & Navigasi Utama -->
+    <header class="bg-ikat-cream/95 backdrop-blur-md border-b border-ikat-gold/60 sticky top-[18px] z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
+                <!-- Brand -->
+                <div class="flex items-center justify-between">
+                    <button onclick="switchSection('beranda')" class="flex items-center gap-3 text-left group">
+                        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-ikat-terracotta to-ikat-maroon flex items-center justify-center shadow-md border border-ikat-gold/50 group-hover:scale-105 transition">
+                            <!-- Ikon Motif Matahari & Sasando Mini -->
+                            <svg class="w-7 h-7 text-ikat-gold" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 3L22 14L33 18L22 22L18 33L14 22L3 18L14 14L18 3Z" stroke="currentColor" stroke-width="2" fill="rgba(233,216,166,0.2)"/>
+                                <circle cx="18" cy="18" r="4" fill="#CA6702"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h1 class="font-display text-base sm:text-xl font-bold text-ikat-maroon tracking-wide leading-tight">
+                                LORONG BUDAYA NUSA TENGGARA TIMUR
+                            </h1>
+                            <p class="text-xs text-ikat-earth/75 font-medium">Ensiklopedia Budaya & Wisata Alam NTT</p>
+                        </div>
+                    </button>
+
+                    <!-- Tombol Pintas Kuis Mobile -->
+                    <button onclick="switchSection('kuis')" class="md:hidden px-3.5 py-2 rounded-xl bg-ikat-saffron text-white text-xs font-bold shadow flex items-center gap-1.5 active:scale-95">
+                        <span>🎮</span> Kuis NTT
+                    </button>
+                </div>
+
+                <!-- Menu Navigasi Scrollable -->
+                <nav id="mainNav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+                    <!-- Diisi secara dinamis oleh JS -->
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kontainer Utama -->
+    <main id="appContainer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 min-h-[75vh]">
+        <!-- Konten dinamis akan dirender di sini -->
+    </main>
+
+    <!-- Footer Budaya -->
+    <footer class="mt-16 bg-ikat-earth text-ikat-gold/90">
+        <div class="ikat-border-top w-full"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div>
+                    <h2 class="font-display text-xl text-ikat-gold font-bold mb-2">Nusa Tenggara Timur</h2>
+                    <p class="text-sm text-ikat-gold/75 leading-relaxed">
+                        Bumi Flobamora — Flores, Sumba, Timor, dan Alor. Merawat warisan leluhur, keindahan alam kepulauan, dan harmoni keberagaman Nusantara.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 justify-start md:justify-center">
+                    <span class="px-3 py-1 rounded-full bg-ikat-maroon/80 border border-ikat-gold/30 text-xs">🏝️ 1.192+ Pulau</span>
+                    <span class="px-3 py-1 rounded-full bg-ikat-flores/80 border border-ikat-gold/30 text-xs">🦎 Taman Nasional Komodo</span>
+                    <span class="px-3 py-1 rounded-full bg-ikat-saffron/80 border border-ikat-gold/30 text-xs">🎶 Sasando & Heo</span>
+                    <span class="px-3 py-1 rounded-full bg-ikat-terracotta/80 border border-ikat-gold/30 text-xs">🧵 Tenun Ikat</span>
+                </div>
+                <div class="md:text-right text-xs text-ikat-gold/70">
+                    <p class="font-semibold text-ikat-gold">Portal Edukasi Budaya & Wisata NTT</p>
+                    <p class="mt-1">Klik kartu mana saja untuk memperbesar foto asli, membaca keterangan gambar & detail budaya, atau uji wawasanmu di Kuis Interaktif.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Detail Informasi Lengkap + Lightbox Foto Asli & Info Gambar -->
+    <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" onclick="closeModal(event)">
+        <div class="bg-ikat-cream border-2 border-ikat-gold rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl modal-animate relative" onclick="event.stopPropagation()">
+            <div class="ikat-border-top w-full sticky top-0 z-10"></div>
+            <button onclick="forceCloseModal()" aria-label="Tutup" class="absolute top-7 right-5 w-10 h-10 rounded-full bg-ikat-maroon/90 text-white flex items-center justify-center hover:bg-ikat-terracotta transition shadow-lg z-20">
+                ✕
+            </button>
+            <div id="modalBody" class="p-6 sm:p-8">
+                <!-- Konten modal diisi dinamis -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. SISTEM ZERO-BROKEN-IMAGE & INFO GAMBAR WAJIB
+        // ==========================================
+        // Arsitektur 4 Tahap:
+        // Tahap 1: URL Wikimedia Commons terverifikasi (Special:FilePath & upload.wikimedia)
+        // Tahap 2: Pencarian Wikimedia Commons API dengan query spesifik
+        // Tahap 3: Pencarian Wikimedia Commons API dengan query wilayah umum (pasti ada hasil nyata)
+        // Tahap 4: Failsafe Poster Visual HD berbasis SVG + Keterangan Gambar Lengkap (anti kotak abu-abu / broken icon)
+        const wikiImageCache = {};
+
+        async function searchWikimediaCommons(query) {
+            if (!query) return null;
+            if (wikiImageCache[query]) return wikiImageCache[query];
+
+            try {
+                const endpoint = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query + ' filetype:bitmap')}&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url&iiurlwidth=800&format=json&origin=*`;
+                const res = await fetch(endpoint);
+                const data = await res.json();
+                if (data && data.query && data.query.pages) {
+                    const pages = Object.values(data.query.pages);
+                    for (const p of pages) {
+                        const info = p.imageinfo && p.imageinfo[0];
+                        const thumb = info && (info.thumburl || info.url);
+                        if (thumb && /\.(jpg|jpeg|png|webp)$/i.test(thumb)) {
+                            wikiImageCache[query] = thumb;
+                            return thumb;
+                        }
+                    }
+                }
+            } catch (e) {
+                // Lanjut ke tahap berikutnya jika offline/CORS
+            }
+            return null;
+        }
+
+        function activateOfflineVisualCard(imgElement) {
+            const wrapper = imgElement.parentElement;
+            if (!wrapper) return;
+            const title = imgElement.dataset.title || 'Warisan Budaya NTT';
+            const origin = imgElement.dataset.origin || 'Nusa Tenggara Timur';
+            const caption = imgElement.dataset.caption || title;
+
+            imgElement.style.display = 'none';
+            const fallbackDiv = document.createElement('div');
+            fallbackDiv.className = 'w-full h-full bg-gradient-to-br from-ikat-maroon via-[#7C2D12] to-ikat-flores p-4 flex flex-col justify-between text-ikat-cream relative overflow-hidden';
+            fallbackDiv.innerHTML = `
+                <svg class="absolute right-[-15px] bottom-[-15px] w-36 h-36 opacity-15 text-ikat-gold pointer-events-none" viewBox="0 0 100 100" fill="none">
+                    <path d="M50 5 L95 50 L50 95 L5 50 Z" stroke="currentColor" stroke-width="6"/>
+                    <path d="M50 22 L78 50 L50 78 L22 50 Z" stroke="currentColor" stroke-width="4"/>
+                    <circle cx="50" cy="50" r="10" fill="currentColor"/>
+                </svg>
+                <div class="flex items-center gap-2 z-10">
+                    <span class="px-2.5 py-0.5 rounded-md bg-ikat-gold/20 border border-ikat-gold/40 text-ikat-gold text-[10px] font-bold uppercase tracking-wider">
+                        📍 ${origin}
+                    </span>
+                </div>
+                <div class="z-10 my-auto">
+                    <div class="font-display text-base sm:text-lg font-bold text-ikat-gold leading-snug">${title}</div>
+                    <p class="text-[11px] text-ikat-cream/90 line-clamp-2 mt-1">${caption}</p>
+                </div>
+            `;
+            wrapper.insertBefore(fallbackDiv, wrapper.firstChild);
+        }
+
+        async function handleImageRecovery(imgElement) {
+            const stage = parseInt(imgElement.dataset.stage || '0', 10);
+            const q1 = imgElement.dataset.q1 || '';
+            const q2 = imgElement.dataset.q2 || '';
+            const directFallback = imgElement.dataset.fallback || '';
+
+            if (stage === 0) {
+                imgElement.dataset.stage = '1';
+                const url1 = await searchWikimediaCommons(q1);
+                if (url1 && url1 !== imgElement.src) {
+                    imgElement.src = url1;
+                    return;
+                }
+            }
+
+            if (stage <= 1) {
+                imgElement.dataset.stage = '2';
+                const url2 = await searchWikimediaCommons(q2);
+                if (url2 && url2 !== imgElement.src) {
+                    imgElement.src = url2;
+                    return;
+                }
+            }
+
+            if (stage <= 2 && directFallback && imgElement.src !== directFallback) {
+                imgElement.dataset.stage = '3';
+                imgElement.src = directFallback;
+                return;
+            }
+
+            // Tahap 4: Visual Ilustratif Tenun NTT agar tidak pernah muncul kotak abu-abu kosong
+            activateOfflineVisualCard(imgElement);
+        }
+
+        function escapeAttr(str) {
+            return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        }
+
+        // Render Foto Asli + Badge Info Gambar di dalam area foto
+        function renderRealPhoto(photoCfg, altText, extraClasses = 'w-full h-full object-cover', showCaptionOverlay = false) {
+            const titleSafe = escapeAttr(altText);
+            const originSafe = escapeAttr(photoCfg.origin || 'Nusa Tenggara Timur');
+            const captionSafe = escapeAttr(photoCfg.caption || altText);
+            const q1Safe = escapeAttr(photoCfg.wikiQuery || altText);
+            const q2Safe = escapeAttr(photoCfg.broadQuery || 'East Nusa Tenggara Indonesia');
+            const fallbackSafe = escapeAttr(photoCfg.fallback || 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800');
+
+            return `
+                <img
+                    src="${photoCfg.url}"
+                    alt="${titleSafe}"
+                    data-title="${titleSafe}"
+                    data-origin="${originSafe}"
+                    data-caption="${captionSafe}"
+                    data-q1="${q1Safe}"
+                    data-q2="${q2Safe}"
+                    data-fallback="${fallbackSafe}"
+                    data-stage="0"
+                    loading="lazy"
+                    onerror="handleImageRecovery(this)"
+                    class="${extraClasses} transition-transform duration-500 group-hover:scale-105 bg-ikat-sand"
+                />
+                ${showCaptionOverlay ? `
+                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/55 to-transparent px-3.5 py-2.5 text-white z-10">
+                        <p class="text-[11px] leading-snug font-medium text-ikat-gold/95 line-clamp-2">
+                            🖼️ <strong>Info Gambar:</strong> ${photoCfg.caption || altText}
+                        </p>
+                    </div>
+                ` : ''}
+            `;
+        }
+
+        // Koleksi Foto Visual Asli dengan URL Wikimedia Special:FilePath & Keterangan Gambar Lengkap
+        const realPhotos = {
+            petaNTT: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=960',
+                wikiQuery: 'Padar Island Komodo National Park',
+                broadQuery: 'Komodo National Park Flores',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kelimutu_2008-08-08.jpg?width=960',
+                origin: 'Taman Nasional Komodo, Manggarai Barat',
+                caption: 'Panorama gugusan pulau dan teluk di Pulau Padar, kawasan Taman Nasional Komodo, Nusa Tenggara Timur.'
+            },
+            tiilangga: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tii_Langga.jpg?width=800',
+                wikiQuery: 'Tii Langga Rote hat',
+                broadQuery: 'Rote island traditional costume Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sasando.jpg?width=800',
+                origin: 'Pulau Rote, Kab. Rote Ndao',
+                caption: 'Topi Ti’i Langga berbahan anyaman daun lontar muda khas pria suku Rote dengan ujung menjulang menyerupai antena.'
+            },
+            sumbaTenun: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kain_Tenun_Ikat_Sumba.jpg?width=800',
+                wikiQuery: 'Sumba ikat textile Indonesia',
+                broadQuery: 'Indonesian ikat weaving textile',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                origin: 'Pulau Sumba, NTT',
+                caption: 'Kain Tenun Ikat Sumba (Hinggi) bermotif fauna sakral kuda dan simbol leluhur Marapu dengan pewarna alam.'
+            },
+            songkeManggarai: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caci_dance_in_Manggarai%2C_Flores.jpg?width=800',
+                wikiQuery: 'Caci dance Manggarai Flores',
+                broadQuery: 'Manggarai Flores traditional dress',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                origin: 'Manggarai, Flores Barat',
+                caption: 'Penari Caci mengenakan kain Songke khas Manggarai berwarna dasar hitam sulam emas dan ikat kepala Sapu.'
+            },
+            timorDawan: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Timorese_ikat_weaving.jpg?width=800',
+                wikiQuery: 'Timor ikat weaving textile Indonesia',
+                broadQuery: 'West Timor traditional weaving Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Uma_Kbubu_at_Boti_Village.jpg?width=800',
+                origin: 'Pulau Timor (TTS, TTU, Kupang)',
+                caption: 'Kain tenun ikat khas Suku Dawan (Atoni) di Pulau Timor dengan motif geometris merah, putih, dan cokelat tanah.'
+            },
+            sabuTenun: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Savu_ikat_textile.jpg?width=800',
+                wikiQuery: 'Savu Sawu ikat cloth Indonesia',
+                broadQuery: 'East Nusa Tenggara ikat textile',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kain_Tenun_Ikat_Sumba.jpg?width=800',
+                origin: 'Pulau Sabu Raijua',
+                caption: 'Tenun ikat Higi Huri dan sarung Ei Raja khas Pulau Sabu dengan motif flora garis yang menandai klen keturunan ibu (Hubi).'
+            },
+            sasando: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sasando.jpg?width=800',
+                wikiQuery: 'Sasando Rote musical instrument',
+                broadQuery: 'Sasando Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tii_Langga.jpg?width=800',
+                origin: 'Pulau Rote, NTT',
+                caption: 'Sasando asli Pulau Rote dengan tabung bambu berdawai dan wadah resonansi kipas dari anyaman daun lontar (Haik).'
+            },
+            heo: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rebab_Indonesia.jpg?width=800',
+                wikiQuery: 'Rebab bowed string instrument Indonesia',
+                broadQuery: 'Traditional Indonesian bowed lute fiddle',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sasando.jpg?width=800',
+                origin: 'Suku Dawan, Pulau Timor',
+                caption: 'Alat musik gesek dawai tradisional (serumpun dengan Heo asal Timor) yang dimainkan menggunakan busur rambut ekor kuda.'
+            },
+            foyDoa: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Suling_Bambu.jpg?width=800',
+                wikiQuery: 'Indonesian bamboo flute suling',
+                broadQuery: 'Bamboo flute traditional music Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sasando.jpg?width=800',
+                origin: 'Kabupaten Ngada, Flores',
+                caption: 'Alat musik tiup bambu tradisional Flores (Foy Doa) yang menghasilkan paduan nada harmonis saat dimainkan.'
+            },
+            mokoAlor: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Moko_drum_Alor.jpg?width=800',
+                wikiQuery: 'Moko bronze drum Alor Indonesia',
+                broadQuery: 'Bronze kettle drum Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sasando.jpg?width=800',
+                origin: 'Kepulauan Alor, NTT',
+                caption: 'Nekara perunggu kuno Moko asal Kepulauan Alor yang berfungsi sebagai alat musik upacara sekaligus maskawin (belis) adat.'
+            },
+            pinkBeach: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Beach%2C_Komodo_Island.jpg?width=800',
+                wikiQuery: 'Pink Beach Komodo Island',
+                broadQuery: 'Komodo Island beach Flores',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                origin: 'Pulau Komodo, Manggarai Barat',
+                caption: 'Hamparan pasir merah muda alami di Pink Beach Pulau Komodo yang terbentuk dari serpihan karang merah Foraminifera.'
+            },
+            kelimutu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kelimutu_2008-08-08.jpg?width=800',
+                wikiQuery: 'Kelimutu crater lakes Flores',
+                broadQuery: 'Kelimutu Ende Flores',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                origin: 'Kabupaten Ende, Flores',
+                caption: 'Pemandangan kawah Danau Tiga Warna Kelimutu di puncak Gunung Kelimutu yang warnanya berubah-ubah secara alami.'
+            },
+            padar: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                wikiQuery: 'Padar Island Komodo',
+                broadQuery: 'Komodo National Park islands',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Beach%2C_Komodo_Island.jpg?width=800',
+                origin: 'Pulau Padar, Manggarai Barat',
+                caption: 'Lanskap ikonik perbukitan sabana Pulau Padar yang diapit tiga teluk berpasir putih, hitam, dan merah muda.'
+            },
+            waeRebo: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                wikiQuery: 'Wae Rebo village Flores',
+                broadQuery: 'Mbaru Niang Wae Rebo',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bena_village%2C_Flores.jpg?width=800',
+                origin: 'Desa Wae Rebo, Manggarai',
+                caption: 'Tujuh rumah adat kerucut Mbaru Niang di Desa Adat Wae Rebo yang berada di lembah pegunungan berkabut 1.200 mdpl.'
+            },
+            sumbaAlam: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wairinding_Hill%2C_East_Sumba.jpg?width=800',
+                wikiQuery: 'Wairinding Hill Sumba',
+                broadQuery: 'Sumba savanna hills Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                origin: 'Sumba Timur, NTT',
+                caption: 'Hamparan perbukitan sabana Bukit Wairinding di Sumba Timur yang membentang luas bak permadani alami.'
+            },
+            riungAlor: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Alor_coral_reef.jpg?width=800',
+                wikiQuery: 'Alor coral reef diving Indonesia',
+                broadQuery: 'Coral reef Flores Komodo Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Beach%2C_Komodo_Island.jpg?width=800',
+                origin: 'Taman Laut Alor & 17 Pulau Riung',
+                caption: 'Keindahan terumbu karang warna-warni dan kejernihan air bawah laut di kawasan Taman Laut NTT.'
+            },
+            komodo: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_with_tongue.jpg?width=800',
+                wikiQuery: 'Varanus komodoensis Komodo dragon',
+                broadQuery: 'Komodo dragon Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Padar_Island%2C_Komodo_National_Park.jpg?width=800',
+                origin: 'Pulau Komodo & Rinca, NTT',
+                caption: 'Komodo (Varanus komodoensis), kadal purba raksasa endemik NTT yang sedang menjulurkan lidah kuning bercabangnya.'
+            },
+            viperBiru: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trimeresurus_insularis_%28blue_phase%29.jpg?width=800',
+                wikiQuery: 'Trimeresurus insularis blue',
+                broadQuery: 'Trimeresurus insularis pit viper',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_with_tongue.jpg?width=800',
+                origin: 'Pulau Komodo, Flores & Timor',
+                caption: 'Ular Viper Biru atau Beludak Pulau Sunda (Trimeresurus insularis) fase biru cyan langka yang endemik di kepulauan NTT.'
+            },
+            kakatua: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cacatua_sulphurea_-Jurong_Bird_Park%2C_Singapore-8a.jpg?width=800',
+                wikiQuery: 'Cacatua sulphurea yellow crested cockatoo',
+                broadQuery: 'Cacatua sulphurea',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Komodo_dragon_with_tongue.jpg?width=800',
+                origin: 'TN Komodo, Sumba & Flores',
+                caption: 'Kakatua Kecil Jambul Kuning (Cacatua sulphurea), burung paruh bengkok dilindungi berbulu putih dengan jambul kuning cerah.'
+            },
+            cendana: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Santalum_album_flowers_and_leaves.jpg?width=800',
+                wikiQuery: 'Santalum album sandalwood',
+                broadQuery: 'Santalum album',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wairinding_Hill%2C_East_Sumba.jpg?width=800',
+                origin: 'Pulau Timor & Sumba',
+                caption: 'Daun dan bunga Pohon Cendana (Santalum album), flora maskot NTT penghasil kayu dan minyak atsiri beraroma harum.'
+            },
+            lontar: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Borassus_flabellifer_palm.jpg?width=800',
+                wikiQuery: 'Borassus flabellifer lontar palm',
+                broadQuery: 'Borassus flabellifer',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wairinding_Hill%2C_East_Sumba.jpg?width=800',
+                origin: 'Pulau Rote, Sabu & Timor',
+                caption: 'Pohon Lontar (Borassus flabellifer) yang menjadi sumber nira gula air, bahan topi Ti’i Langga, dan resonator Sasando.'
+            },
+            bungaSepe: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Delonix_regia_flamboyant.jpg?width=800',
+                wikiQuery: 'Delonix regia red flowers',
+                broadQuery: 'Delonix regia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kelimutu_2008-08-08.jpg?width=800',
+                origin: 'Kota Kupang, Pulau Timor',
+                caption: 'Mekarnya Bunga Sepe / Flamboyan (Delonix regia) berwarna merah jingga menyala yang menjadi ikon akhir tahun Kota Kupang.'
+            },
+            umaKbubu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Uma_Kbubu_at_Boti_Village.jpg?width=800',
+                wikiQuery: 'Uma Kbubu Boti Timor',
+                broadQuery: 'Traditional house Timor Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                origin: 'Desa Boti, Pulau Timor',
+                caption: 'Rumah adat bulat Uma Kbubu milik Suku Dawan di Timor dengan atap alang-alang kerucut yang menjuntai hingga ke tanah.'
+            },
+            umaBokulu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_house_in_Waikabubak%2C_Sumba.jpg?width=800',
+                wikiQuery: 'Traditional house Sumba Waikabubak',
+                broadQuery: 'Sumba traditional house Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                origin: 'Waikabubak, Pulau Sumba',
+                caption: 'Rumah adat Uma Bokulu / Uma Mbatangu di Sumba dengan menara atap alang-alang tinggi sebagai tempat bersemayam arwah Marapu.'
+            },
+            saoRia: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bena_village%2C_Flores.jpg?width=800',
+                wikiQuery: 'Bena village Ngada Flores',
+                broadQuery: 'Bena Flores Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                origin: 'Kampung Adat Bena, Ngada (Flores)',
+                caption: 'Deretan rumah adat tradisional Flores di Kampung Megalitikum Bena dengan latar belakang Gunung Inerie.'
+            },
+            ammuHawu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Savu_traditional_house.jpg?width=800',
+                wikiQuery: 'Savu island traditional house',
+                broadQuery: 'Traditional wooden house East Nusa Tenggara',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_house_in_Waikabubak%2C_Sumba.jpg?width=800',
+                origin: 'Pulau Sabu Raijua',
+                caption: 'Arsitektur rumah adat Ammu Hawu di Pulau Sabu yang rangkanya menyerupai bentuk perahu terbalik simbol leluhur pelaut.'
+            },
+            seiSapi: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sei_Sapi_Kupang.jpg?width=800',
+                wikiQuery: 'Sei sapi smoked beef Kupang',
+                broadQuery: 'Indonesian smoked beef dish',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jagung_Bose.jpg?width=800',
+                origin: 'Kota Kupang & Pulau Timor',
+                caption: 'Sajian Se’i Sapi khas Kupang yang diasapi menggunakan bara kayu kosambi, disajikan bersama sambal lu’at dan sayuran.'
+            },
+            jagungBose: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jagung_Bose.jpg?width=800',
+                wikiQuery: 'Jagung bose Indonesian corn dish',
+                broadQuery: 'Indonesian corn porridge beans',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sei_Sapi_Kupang.jpg?width=800',
+                origin: 'Timor & Kepulauan NTT',
+                caption: 'Semangkuk Jagung Bose gurih dari olahan jagung putih pipilan yang dimasak lembut bersama kacang merah dan santan.'
+            },
+            catemak: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Catemak_jagung.jpg?width=800',
+                wikiQuery: 'Corn pumpkin vegetable soup Indonesia',
+                broadQuery: 'Indonesian corn soup dish',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jagung_Bose.jpg?width=800',
+                origin: 'Kupang & Pulau Timor',
+                caption: 'Catemak Jagung, hidangan berkuah sehat dari perpaduan biji jagung manis, labu lilin, kacang hijau, dan daun pepaya muda.'
+            },
+            koloBambu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lemang_bamboo_rice.jpg?width=800',
+                wikiQuery: 'Bamboo sticky rice lemang Indonesia',
+                broadQuery: 'Indonesian rice cooked in bamboo',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sei_Sapi_Kupang.jpg?width=800',
+                origin: 'Manggarai, Flores',
+                caption: 'Kolo (nasi bakar dalam ruas bambu muda) yang dibakar di atas bara api untuk sajian wajib upacara syukuran panen Penti.'
+            },
+            jawada: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kue_Jawada.jpg?width=800',
+                wikiQuery: 'Kue rambut jawada Flores Alor',
+                broadQuery: 'Indonesian crispy fried sweet snack',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jagung_Bose.jpg?width=800',
+                origin: 'Flores Timur & Alor',
+                caption: 'Kue Jawada (Kue Rambut) renyah berbahan tepung beras dan gula lontar yang dibentuk segitiga menyerupai untaian rambut emas.'
+            },
+            rumpuRampe: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tumis_bunga_pepaya.jpg?width=800',
+                wikiQuery: 'Tumis bunga pepaya Indonesian food',
+                broadQuery: 'Indonesian stir fried vegetables dish',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sei_Sapi_Kupang.jpg?width=800',
+                origin: 'Flores & Maumere',
+                caption: 'Tumisan Rumpu Rampe khas Flores yang memadukan bunga pepaya, daun pepaya, jantung pisang, dan udang rebon.'
+            },
+            senjataSurik: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surik_Timor.jpg?width=800',
+                wikiQuery: 'Surik sword Timor Indonesia',
+                broadQuery: 'Indonesian traditional sword parang',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caci_dance_in_Manggarai%2C_Flores.jpg?width=800',
+                origin: 'Pulau Timor & Belu',
+                caption: 'Pedang pusaka Surik dan keris Sundu khas Timor yang dikenakan panglima adat (Meo) dalam upacara penyambutan tamu.'
+            },
+            parangKabeala: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sumba_parang_sword.jpg?width=800',
+                wikiQuery: 'Sumba parang traditional sword',
+                broadQuery: 'Sumba warrior traditional weapon',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_house_in_Waikabubak%2C_Sumba.jpg?width=800',
+                origin: 'Pulau Sumba',
+                caption: 'Parang panjang Kabeala dengan sarung kayu dan gagang bertanduk yang diselipkan di pinggang busana adat pria Sumba.'
+            },
+            dopiLarik: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Caci_dance_in_Manggarai%2C_Flores.jpg?width=800',
+                wikiQuery: 'Caci dance shield whip Manggarai',
+                broadQuery: 'Caci Manggarai Flores',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wae_Rebo_village.jpg?width=800',
+                origin: 'Manggarai, Flores',
+                caption: 'Perisai kulit kerbau bundar (Dopi) dan cambuk rotan (Larik) yang digunakan dalam adu ketangkasan Tari Caci Manggarai.'
+            },
+            busurAlor: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_bow_and_arrows_Indonesia.jpg?width=800',
+                wikiQuery: 'Traditional bow and arrow Indonesia',
+                broadQuery: 'Bamboo bow arrows Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Moko_drum_Alor.jpg?width=800',
+                origin: 'Kepulauan Alor',
+                caption: 'Busur bambu (Busu) dan anak panah tradisional khas Kepulauan Alor yang digunakan dalam berburu maupun tarian Lego-Lego.'
+            },
+            ceritaBelu: {
+                url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Uma_Kbubu_at_Boti_Village.jpg?width=800',
+                wikiQuery: 'Timor highlands landscape Indonesia',
+                broadQuery: 'Timor traditional village Indonesia',
+                fallback: 'https://commons.wikimedia.org/wiki/Special:FilePath/Wairinding_Hill%2C_East_Sumba.jpg?width=800',
+                origin: 'Kabupaten Belu, Pulau Timor',
+                caption: 'Suasana perkampungan adat di perbukitan Timor yang menjadi latar kisah rakyat legendaris Suri Ikun dan Dua Burung.'
+            }
+        };
+
+        // ==========================================
+        // 2. BASIS DATA ENSIKLOPEDIA BUDAYA NTT (FOTO ASLI)
+        // ==========================================
+        const nttData = {
+            pakaian: [
+                {
+                    id: 'rote',
+                    title: 'Ti’i Langga & Tenun Rote',
+                    origin: 'Pulau Rote (Kab. Rote Ndao)',
+                    tag: 'Ikonik & Berwibawa',
+                    photo: realPhotos.tiilangga,
+                    summary: 'Busana pria Rote yang paling ikonik dengan topi anyaman daun lontar berujung lancip menyerupai cula/antena.',
+                    details: 'Topi Ti’i Langga terbuat dari anyaman daun lontar muda yang dikeringkan. Bentuk cula yang menjulang tinggi melambangkan kewibawaan, kepemimpinan, dan kepercayaan diri masyarakat Rote. Pakaian ini dipadukan dengan kain tenun ikat Rote bermotif gelap dengan garis-garis cerah yang diselempangkan di bahu serta dililitkan di pinggang.',
+                    funFact: 'Bentuk Ti’i Langga konon terinspirasi dari topi pelaut Portugis dan Spanyol pada abad ke-16 yang kemudian diadaptasi dengan kearifan lokal anyaman lontar Rote.'
+                },
+                {
+                    id: 'sumba',
+                    title: 'Hinggi & Lau (Tenun Sumba)',
+                    origin: 'Pulau Sumba',
+                    tag: 'Sarat Simbol Marapu',
+                    photo: realPhotos.sumbaTenun,
+                    summary: 'Kain tenun ikat berkelas dunia dengan motif fauna sakral seperti kuda, udang, buaya, hingga tengkorak.',
+                    details: 'Pria Sumba mengenakan dua lembar kain Hinggi (satu di pinggang/kombu dan satu diselempangkan di bahu) dilengkapi ikat kepala Tiara (kain kepala) dan parang Kabeala. Wanita Sumba mengenakan sarung Lau dengan motif timbul (pahikung) dan perhiasan Mamuli di telinga atau dada.',
+                    funFact: 'Pembuatan satu lembar kain Hinggi Sumba Timur menggunakan pewarna alami (akar mengkudu untuk merah dan daun nila untuk biru) bisa memakan waktu 6 bulan hingga 2 tahun!'
+                },
+                {
+                    id: 'manggarai',
+                    title: 'Songke Manggarai',
+                    origin: 'Manggarai, Flores Barat',
+                    tag: 'Kain Hitam Sulam Emas',
+                    photo: realPhotos.songkeManggarai,
+                    summary: 'Kain tenun berwarna dasar hitam pekat yang melambangkan keagungan, dihiasi motif sulaman benang warna-warni.',
+                    details: 'Songke Manggarai didominasi warna hitam sebagai simbol kesuburan tanah dan keagungan, dengan motif sulaman seperti Wela Kaweng (bunga) dan Mata Manuk. Pria memadukannya dengan ikat kepala Sapu dan selendang Mbero, sedangkan wanita memakai kebaya serta konde berhias Bali Belo.',
+                    funFact: 'Dalam adat Manggarai, kain Songke wajib dikenakan saat upacara Penti (syukuran panen) dan tarian Caci.'
+                },
+                {
+                    id: 'timor',
+                    title: 'Busana Adat Suku Dawan (Atoni)',
+                    origin: 'Pulau Timor (TTS, TTU, Kupang)',
+                    tag: 'Warna Cerah & Aluk',
+                    photo: realPhotos.timorDawan,
+                    summary: 'Kain tenun Futus/Buna dengan perpaduan warna merah, kuning, dan hitam yang melambangkan keberanian.',
+                    details: 'Pria Dawan mengenakan selimut (Beti), ikat kepala (Pilu/Destar), gelang perak, serta tas sirih pinang (Aluk) yang selalu dibawa sebagai simbol keramahtamahan. Wanita mengenakan sarung (Tais) dan baju bodo/kebaya dengan hiasan sisir bulan sabit di kepala.',
+                    funFact: 'Menawarkan sirih pinang dari tas Aluk adalah tata krama tertinggi saat menyambut tamu di Timor.'
+                },
+                {
+                    id: 'sabu',
+                    title: 'Higi Huri & Ei Raja',
+                    origin: 'Pulau Sabu Raijua',
+                    tag: 'Warisan Klen Hubi',
+                    photo: realPhotos.sabuTenun,
+                    summary: 'Tenun ikat khas Sabu yang motifnya ditentukan berdasarkan garis keturunan ibu (Hubi Ae dan Hubi Iki).',
+                    details: 'Pria Sabu memakai Higi Huri (selimut tenun) yang dililitkan dengan ikat pinggang, dilengkapi ikat kepala dan kalung mutisalak. Wanita mengenakan sarung Ei Raja yang ditenun dengan teknik ikat halus bermotif bunga dan geometris.',
+                    funFact: 'Di Pulau Sabu, motif kain tenun menjadi penanda identitas marga matrilineal (garis ibu) pemakainya.'
+                }
+            ],
+            musik: [
+                {
+                    id: 'sasando',
+                    title: 'Sasando (Alat Musik Petik)',
+                    origin: 'Pulau Rote',
+                    tag: 'Warisan Dunia',
+                    photo: realPhotos.sasando,
+                    summary: 'Alat musik petik berdawai dari tabung bambu dengan resonator unik berbentuk kipas dari daun lontar (Haik).',
+                    details: 'Nama Sasando berasal dari kata bahasa Rote "Sasandu" yang artinya alat yang bergetar atau berbunyi. Bagian utamanya adalah tabung bambu tempat dawai direntangkan, dilengkapi penyangga kayu kecil (Senda) untuk mengatur nada. Wadah anyaman daun lontar melengkung (Haik) berfungsi memantulkan dan memperkeras resonansi suara.',
+                    funFact: 'Sasando tradisional memiliki 28 hingga 32 dawai (Sasando Engkel & Dobel), dan kini telah dikembangkan versi Sasando Elektrik oleh maestro asal Rote.'
+                },
+                {
+                    id: 'heo',
+                    title: 'Heo (Alat Musik Gesek)',
+                    origin: 'Suku Dawan, Pulau Timor',
+                    tag: 'Melodi Syair Tradisional',
+                    photo: realPhotos.heo,
+                    summary: 'Alat musik gesek tradisional berdawai empat yang terbuat dari kayu dan senar rambut ekor kuda.',
+                    details: 'Heo dimainkan dengan cara digesek menggunakan busur kayu yang direntangi rambut ekor kuda atau serat alami (tali gewang). Suaranya yang mendayu dan ekspresif sering digunakan untuk mengiringi tuturan syair adat (Natoni), nyanyian rakyat, maupun tarian pergaulan di pedalaman Timor.',
+                    funFact: 'Sebelum dimainkan, senar busur Heo digosokkan pada getah pohon tertentu agar menghasilkan gesekan suara yang nyaring.'
+                },
+                {
+                    id: 'foydoa',
+                    title: 'Foy Doa (Suling Ganda)',
+                    origin: 'Kabupaten Ngada, Flores',
+                    tag: 'Harmoni Ganda',
+                    photo: realPhotos.foyDoa,
+                    summary: 'Suling bambu kembar yang ditiup bersamaan oleh satu pemain untuk menghasilkan dua nada harmonis.',
+                    details: 'Foy Doa berarti "suling ganda" dalam bahasa Bajawa/Ngada. Terbuat dari dua batang bambu kecil sejajar yang diikat menjadi satu. Biasanya dimainkan pada malam hari oleh muda-mudi sambil melantunkan syair tradisional.',
+                    funFact: 'Nada yang dihasilkan Foy Doa berupa nada tunggal maupun ganda yang berpadu alami seperti koor.'
+                },
+                {
+                    id: 'moko',
+                    title: 'Moko & Gong Waning',
+                    origin: 'Alor & Sikka (Maumere)',
+                    tag: 'Nekara Perunggu Kuno',
+                    photo: realPhotos.mokoAlor,
+                    summary: 'Moko adalah genderang perunggu berbentuk dandang dari Alor yang juga menjadi maskawin (belis) bernilai tinggi.',
+                    details: 'Moko merupakan peninggalan peradaban logam kuno (kebudayaan Dongson) yang sangat dihormati di Kepulauan Alor. Selain sebagai alat musik perkusi dalam upacara adat, Moko menjadi simbol status sosial dan syarat sah pernikahan adat. Sementara di Sikka (Flores), ansambel Gong Waning memadukan gendang dan gong untuk mengiringi tarian Hegong.',
+                    funFact: 'Pulau Alor dijuluki "Negeri Seribu Moko" karena banyaknya koleksi Moko kuno yang diwariskan turun-temurun.'
+                }
+            ],
+            alam: [
+                {
+                    id: 'pinkbeach',
+                    title: 'Pink Beach (Pantai Tangsi)',
+                    origin: 'Pulau Komodo, Manggarai Barat',
+                    tag: '1 dari 7 di Dunia',
+                    photo: realPhotos.pinkBeach,
+                    summary: 'Pantai berpasir merah muda alami yang berpadu dengan air laut jernih berwarna biru toska dan bukit sabana.',
+                    details: 'Warna merah muda yang menakjubkan pada pasir pantai ini berasal dari organisme mikroskopis bernama Foraminifera yang menghasilkan pigmen merah pada terumbu karang. Pecahan karang merah tersebut terbawa ombak ke tepian dan bercampur dengan pasir putih halus.',
+                    funFact: 'Selain bersantai di tepi pantai, perairan Pink Beach merupakan surga snorkeling dengan ratusan spesies karang keras dan lunak.'
+                },
+                {
+                    id: 'kelimutu',
+                    title: 'Danau Tiga Warna Kelimutu',
+                    origin: 'Kabupaten Ende, Flores',
+                    tag: 'Keajaiban Vulkanik',
+                    photo: realPhotos.kelimutu,
+                    summary: 'Tiga danau kawah di puncak Gunung Kelimutu yang dapat berubah warna secara alami dari waktu ke waktu.',
+                    details: 'Ketiga danau tersebut memiliki nama dan makna spiritual bagi suku Lio: Tiwu Ata Mbupu (danau arwah orang tua), Tiwu Nuwa Muri Koo Fai (danau arwah muda-mudi), dan Tiwu Ata Polo (danau arwah yang melakukan kejahatan). Perubahan warna terjadi akibat reaksi kimia mineral vulkanik, gas belerang, dan pembiasan cahaya.',
+                    funFact: 'Warna Danau Kelimutu pernah berubah menjadi biru toska, hijau lumut, merah kecokelatan, hingga hitam pekat.'
+                },
+                {
+                    id: 'padar',
+                    title: 'Pulau Padar & TN Komodo',
+                    origin: 'Manggarai Barat, Flores',
+                    tag: 'Situs Warisan UNESCO',
+                    photo: realPhotos.padar,
+                    summary: 'Pulau dengan lanskap perbukitan sabana dramatis yang dikelilingi tiga teluk berpasir putih, hitam, dan merah muda.',
+                    details: 'Terletak di antara Pulau Komodo dan Pulau Rinca, puncak Pulau Padar menawarkan panorama ikonik berupa deretan bukit memanjang yang menjorok ke laut biru.',
+                    funFact: 'Pulau Padar pernah menjadi salah satu pulau yang diabadikan dalam desain uang pecahan Rp50.000 emisi 2022.'
+                },
+                {
+                    id: 'waerebo',
+                    title: 'Desa Adat Wae Rebo',
+                    origin: 'Manggarai, Flores',
+                    tag: 'Desa di Atas Awan',
+                    photo: realPhotos.waeRebo,
+                    summary: 'Perkampungan adat terpencil di ketinggian 1.200 mdpl yang dikelilingi pegunungan dan kabut pagi.',
+                    details: 'Wae Rebo terkenal karena mempertahankan tujuh rumah adat kerucut Mbaru Niang yang usianya mencapai ratusan tahun. Desa ini meraih penghargaan bergengsi UNESCO Asia-Pacific Awards for Cultural Heritage Conservation.',
+                    funFact: 'Wisatawan yang tiba di Wae Rebo wajib mengikuti upacara penyambutan "Waelu" di rumah utama sebelum berkeliling desa.'
+                },
+                {
+                    id: 'sumbaalam',
+                    title: 'Bukit Wairinding & Savana Sumba',
+                    origin: 'Sumba Timur',
+                    tag: 'Eksotisme Sabana & Sunset',
+                    photo: realPhotos.sumbaAlam,
+                    summary: 'Hamparan perbukitan sabana luas bak permadani emas serta siluet pohon bakau menari saat matahari terbenam.',
+                    details: 'Bukit Wairinding menampilkan lekukan sabana yang hijau saat musim hujan dan berubah kuning keemasan saat kemarau. Sementara Pantai Walakiri terkenal dengan pohon mangrove kerdil di tepi pantai yang bentuk rantingnya menyerupai penari saat siluet senja.',
+                    funFact: 'Sumba dijuluki "Negeri Sandalwood" dan surga fotografi lanskap di Indonesia Timur.'
+                },
+                {
+                    id: 'riungalor',
+                    title: 'Taman Laut 17 Pulau Riung & Alor',
+                    origin: 'Ngada (Flores) & Kepulauan Alor',
+                    tag: 'Surga Bawah Laut',
+                    photo: realPhotos.riungAlor,
+                    summary: 'Gugusan pulau-pulau kecil berpasir putih serta taman laut kelas dunia dengan arus jernih.',
+                    details: '17 Pulau Riung di pesisir utara Flores memiliki keunikan koloni ribuan kelelawar buah (kalong) di Pulau Ontoloe. Sementara Taman Laut Alor dikenal sebagai salah satu titik penyelaman terbaik dunia dengan visibilitas air mencapai 40 meter.',
+                    funFact: 'Perairan Alor juga menjadi jalur migrasi paus biru dan lumba-lumba.'
+                }
+            ],
+            florafauna: [
+                {
+                    id: 'komodo',
+                    title: 'Komodo (Varanus komodoensis)',
+                    origin: 'Pulau Komodo, Rinca, Flores, Gili Motang',
+                    tag: 'Fauna Endemik Purba',
+                    photo: realPhotos.komodo,
+                    summary: 'Spesies kadal raksasa terbesar yang masih hidup di dunia, panjangnya dapat mencapai 3 meter dengan berat lebih dari 70 kg.',
+                    details: 'Komodo adalah predator puncak yang memiliki indra penciuman sangat tajam menggunakan lidah kuning bercabangnya (mampu mencium bau mangsa hingga jarak 4–9 km). Air liurnya mengandung puluhan jenis bakteri serta kelenjar bisa yang menurunkan tekanan darah mangsa.',
+                    funFact: 'Masyarakat lokal menyebut Komodo dengan nama "Ora" dan menganggapnya sebagai saudara kembar manusia menurut legenda.'
+                },
+                {
+                    id: 'viperbiru',
+                    title: 'Ular Viper Biru / Beludak Pulau Sunda',
+                    origin: 'Pulau Komodo, Flores, Timor, Wetar',
+                    tag: 'Reptil Endemik Eksotis',
+                    photo: realPhotos.viperBiru,
+                    summary: 'Ular berbisa endemik kepulauan Sunda Kecil (Trimeresurus insularis) yang terkenal karena warna biru pirusnya yang memukau.',
+                    details: 'Meskipun spesies Trimeresurus insularis memiliki variasi warna hijau dan kuning di pulau lain, populasi di Pulau Komodo dan beberapa wilayah NTT memiliki warna biru cyan/pirus yang sangat langka dan indah. Ular ini bersifat arboreal (hidup di pepohonan) dan aktif berburu di malam hari (nokturnal).',
+                    funFact: 'Sebagai jenis pit viper, ular ini memiliki organ sensor panas di antara mata dan lubang hidungnya untuk mendeteksi mangsa berdarah panas dalam gelap.'
+                },
+                {
+                    id: 'kakatua',
+                    title: 'Kakatua Kecil Jambul Kuning',
+                    origin: 'TN Komodo, Sumba, Flores',
+                    tag: 'Satwa Dilindungi (Kritis)',
+                    photo: realPhotos.kakatua,
+                    summary: 'Burung paruh bengkok cerdas (Cacatua sulphurea) berbulu putih bersih dengan jambul kuning cerah yang dapat ditegakkan.',
+                    details: 'Kakatua kecil jambul kuning merupakan burung endemik kawasan Wallacea, termasuk NTT (subspesies C. s. citrinocristata di Sumba berjambul jingga-kuning). Burung ini sangat setia pada pasangannya seumur hidup dan bersarang di lubang pohon tinggi.',
+                    funFact: 'Jambul kuningnya akan berdiri tegak ketika burung ini merasa terkejut, bersemangat, atau sedang berkomunikasi dengan kawanannya.'
+                },
+                {
+                    id: 'cendana',
+                    title: 'Pohon Cendana (Santalum album)',
+                    origin: 'Pulau Timor & Sumba',
+                    tag: 'Flora Maskot NTT',
+                    photo: realPhotos.cendana,
+                    summary: 'Pohon penghasil kayu dan minyak atsiri beraroma harum semerbak yang sejak berabad-abad lalu menjadi komoditas mewah dunia.',
+                    details: 'Cendana adalah tumbuhan hemiparasit yang pada masa awal pertumbuhannya membutuhkan pohon inang untuk menyerap nutrisi. Bagian teras kayu (heartwood) mengandung minyak santalol yang aromanya bertahan puluhan tahun, digunakan untuk parfum, dupa, hingga ukiran kipas.',
+                    funFact: 'Saking berharganya Cendana di masa lalu, Pulau Sumba pernah dijuluki "Sandalwood Island".'
+                },
+                {
+                    id: 'lontar',
+                    title: 'Pohon Lontar (Borassus flabellifer)',
+                    origin: 'Pulau Rote, Sabu, Timor',
+                    tag: 'Pohon Kehidupan',
+                    photo: realPhotos.lontar,
+                    summary: 'Pohon palma tangguh di lahan kering NTT yang seluruh bagiannya dimanfaatkan masyarakat untuk kehidupan sehari-hari.',
+                    details: 'Nira lontar disadap menjadi minuman segar (tuak manis) dan dimasak menjadi gula air atau gula lempeng sumber energi utama masyarakat Rote dan Sabu. Daunnya menjadi bahan pembuat topi Ti’i Langga, resonator Sasando, anyaman tikar, hingga atap rumah.',
+                    funFact: 'Pohon Lontar mampu tumbuh subur di daerah beriklim kering ekstrem di mana tanaman pangan lain sulit bertahan.'
+                },
+                {
+                    id: 'bungasepe',
+                    title: 'Bunga Sepe / Flamboyan (Delonix regia)',
+                    origin: 'Kupang & Pegunungan Flores',
+                    tag: 'Flora Ikonik Kota Kupang',
+                    photo: realPhotos.bungaSepe,
+                    summary: 'Bunga Sepe (Delonix regia) bermekaran merah menyala setiap November–Desember dan menjadi ikon kota Kupang.',
+                    details: 'Ketika musim hujan pertama tiba menjelang akhir tahun, jalanan Kota Kupang berubah menjadi lautan merah jingga karena mekarnya Bunga Sepe, sehingga dijuluki "Bunga Natal". Sementara di dataran tinggi Gunung Kelimutu dan Inerie tumbuh Edelweis Flores yang abadi.',
+                    funFact: 'Nama Bunga Sepe berasal dari bahasa Portugis dan menjadi simbol kemeriahan akhir tahun masyarakat Kupang.'
+                }
+            ],
+            rumah: [
+                {
+                    id: 'mbaruniang',
+                    title: 'Mbaru Niang',
+                    origin: 'Wae Rebo, Manggarai (Flores)',
+                    tag: 'Arsitektur Kerucut 5 Lantai',
+                    photo: realPhotos.waeRebo,
+                    summary: 'Rumah adat berbentuk kerucut menjulang tinggi dengan atap daun lontar dan ijuk yang hampir menyentuh tanah.',
+                    details: 'Mbaru Niang memiliki lima tingkatan ruangan dengan fungsi sakral: (1) Lutur untuk tempat tinggal bersama, (2) Lobo untuk loteng penyimpanan bahan makanan, (3) Lentar untuk menyimpan benih tanaman, (4) Lempa Rae untuk cadangan makanan saat paceklik, dan (5) Hekang Kode sebagai tempat paling suci untuk sesajen leluhur.',
+                    funFact: 'Struktur Mbaru Niang dibangun tanpa menggunakan paku besi sama sekali, melainkan ikatan rotan dan pasak kayu yang tahan gempa.'
+                },
+                {
+                    id: 'umakbubu',
+                    title: 'Uma Kbubu (Lopo & Ume Kbubu)',
+                    origin: 'Suku Dawan / Atoni, Pulau Timor',
+                    tag: 'Rumah Bulat Tahan Dingin',
+                    photo: realPhotos.umaKbubu,
+                    summary: 'Rumah tradisional berbentuk bulat melingkar dengan atap alang-alang kerucut yang menjuntai rendah hingga ke tanah.',
+                    details: 'Desain pintu Uma Kbubu sengaja dibuat rendah sehingga siapa pun yang masuk harus menunduk sebagai tanda penghormatan kepada tuan rumah. Di bagian tengah dalam rumah terdapat tungku api (tunaf) yang menghangatkan ruangan sekaligus mengasapi hasil panen jagung di loteng.',
+                    funFact: 'Bentuk bulat tanpa sudut berfungsi memecah terpaan angin kencang pegunungan Timor dan menjaga suhu hangat di dalam.'
+                },
+                {
+                    id: 'umabokulu',
+                    title: 'Uma Bokulu / Uma Mbatangu',
+                    origin: 'Pulau Sumba (Kampung Praijing & Tarung)',
+                    tag: 'Atap Menara Marapu',
+                    photo: realPhotos.umaBokulu,
+                    summary: 'Rumah panggung kayu berstruktur tiga tingkat dengan menara atap menjulang tinggi di bagian tengah.',
+                    details: 'Terbagi menjadi tiga bagian simbolis: bagian bawah (kolong) untuk hewan ternak, bagian tengah untuk hunian manusia, dan bagian puncak menara (uma deta) sebagai tempat penyimpanan benda pusaka dan bersemayamnya arwah leluhur (Marapu).',
+                    funFact: 'Empat tiang utama penyangga rumah Sumba diukir khusus dan melambangkan empat pilar kekuatan keluarga.'
+                },
+                {
+                    id: 'saoria',
+                    title: 'Sao Ria & Kampung Adat Bena',
+                    origin: 'Suku Lio & Ngada, Flores',
+                    tag: 'Arsitektur Megalitikum Flores',
+                    photo: realPhotos.saoRia,
+                    summary: 'Rumah panggung tradisional dengan atap alang-alang tinggi dan ukiran kayu simbol kesuburan serta pelataran batu megalitikum.',
+                    details: 'Sao Ria di Ende merupakan rumah besar tempat tinggal pemimpin adat (Mosalaki) sekaligus pusat musyawarah kampung adat. Sementara di Kampung Adat Bena (Ngada), rumah-rumah adat berjajar mengelilingi batu-batu megalitikum (Bhaga dan Ngadhu) penghormatan leluhur.',
+                    funFact: 'Di depan rumah adat biasanya terdapat pelataran batu tempat ritual adat dan tarian Gawi dilaksanakan.'
+                },
+                {
+                    id: 'ammuhawu',
+                    title: 'Ammu Hawu (Rumah Perahu Sabu)',
+                    origin: 'Pulau Sabu Raijua',
+                    tag: 'Filosofi Perahu Terbalik',
+                    photo: realPhotos.ammuHawu,
+                    summary: 'Rumah adat panggung yang bentuk atap dan rangkanya menyerupai lambung perahu terbalik.',
+                    details: 'Bentuk ini mencerminkan sejarah leluhur orang Sabu sebagai pelaut ulung yang berlayar melintasi samudra. Setiap bagian rumah diberi nama sesuai istilah bagian perahu seperti haluan, buritan, dan layar.',
+                    funFact: 'Pintu masuk Ammu Hawu terbagi untuk laki-laki dan perempuan sesuai aturan adat setempat.'
+                }
+            ],
+            makanan: [
+                {
+                    id: 'sei',
+                    title: 'Se’i (Daging Asap Khas Timor)',
+                    origin: 'Kupang & Pulau Timor',
+                    tag: 'Kuliner Legendaris NTT',
+                    photo: realPhotos.seiSapi,
+                    summary: 'Daging sapi atau babi yang diiris memanjang dan diasapi perlahan menggunakan bara kayu kosambi.',
+                    details: 'Kata "Se’i" dalam bahasa Rote berarti daging yang disayat tipis memanjang. Daging tidak dipanggang langsung di atas api, melainkan diasapi selama berjam-jam menggunakan kayu dan daun pohon kosambi (Schleichera oleosa) sehingga menghasilkan aroma asap wangi yang khas dan warna kemerahan alami. Disajikan bersama sambal lu’at dan tumis bunga pepaya.',
+                    funFact: 'Sambal Lu’at adalah sambal khas Kupang yang dibuat dari cabai rawit, perasan jeruk nipis, daun kemangi, dan daun siba yang difermentasi.'
+                },
+                {
+                    id: 'jagungbose',
+                    title: 'Jagung Bose',
+                    origin: 'Timor & Seluruh NTT',
+                    tag: 'Pangan Pokok Tradisional',
+                    photo: realPhotos.jagungBose,
+                    summary: 'Bubur gurih yang terbuat dari jagung putih pipilan yang telah dilunakkan, dimasak bersama kacang merah dan santan.',
+                    details: 'Jagung Bose merupakan makanan pokok masyarakat NTT yang kaya serat dan protein. Biji jagung putih ditumbuk untuk membuang kulit arinya (proses "bose") sebelum direbus hingga empuk dengan kacang merah, kacang tanah, dan santan kelapa.',
+                    funFact: 'Jagung Bose sangat nikmat disantap hangat bersama daging Se’i dan ikan kuah asam.'
+                },
+                {
+                    id: 'catemak',
+                    title: 'Catemak Jagung',
+                    origin: 'Kupang & Timor',
+                    tag: 'Sajian Sayur & Penutup',
+                    photo: realPhotos.catemak,
+                    summary: 'Hidangan berkuah gurih dari perpaduan biji jagung, labu lilin, kacang hijau, dan daun pepaya muda.',
+                    details: 'Meski sering disebut makanan penutup (dessert), Catemak Jagung bercita rasa asin-gurih alami dari kaldu kacang-kacangan dan manis alami labu kuning/labu lilin. Hidangan ini menjadi menu sehat favorit keluarga di NTT.',
+                    funFact: 'Kombinasi sayur hijau dan kacang-kacangan membuat Catemak Jagung kaya nutrisi tanpa menggunakan banyak minyak.'
+                },
+                {
+                    id: 'kolo',
+                    title: 'Kolo (Nasi Bakar Bambu)',
+                    origin: 'Manggarai, Flores',
+                    tag: 'Hidangan Upacara Penti',
+                    photo: realPhotos.koloBambu,
+                    summary: 'Beras yang dibumbui rempah dan garam lalu dimasukkan ke dalam ruas bambu muda dan dibakar di atas bara.',
+                    details: 'Kolo merupakan sajian wajib dalam pesta adat syukuran panen (Penti) di Manggarai. Aroma bambu muda yang terbakar meresap ke dalam nasi, membuatnya pulen, harum, dan tahan lama.',
+                    funFact: 'Bambu yang digunakan untuk membuat Kolo harus bambu muda berdinding tipis agar panas bara merata.'
+                },
+                {
+                    id: 'jawada',
+                    title: 'Jawada (Kue Rambut)',
+                    origin: 'Flores Timur & Alor',
+                    tag: 'Camilan Renyah Manis',
+                    photo: realPhotos.jawada,
+                    summary: 'Kue tradisional berwarna cokelat keemasan dengan tekstur renyah menyerupai untaian rambut halus.',
+                    details: 'Terbuat dari adonan tepung beras, gula aren (gula lontar), santan, dan sedikit air nira yang dikucurkan melalui batok kelapa berlubang-lubang kecil langsung ke minyak panas, lalu dilipat membentuk segitiga.',
+                    funFact: 'Jawada sering dijadikan oleh-oleh khas dan suguhan wajib dalam pesta pernikahan adat di Flores Timur dan Alor.'
+                },
+                {
+                    id: 'rumpurampe',
+                    title: 'Rumpu Rampe',
+                    origin: 'Flores & Maumere',
+                    tag: 'Tumisan Khas Flores',
+                    photo: realPhotos.rumpuRampe,
+                    summary: 'Tumisan pedas gurih yang memadukan daun pepaya, bunga pepaya, jantung pisang, daun singkong, dan udang rebon.',
+                    details: 'Rumpu Rampe mengolah berbagai sayuran kebun menjadi hidangan yang menggugah selera. Rasa pahit alami bunga pepaya diolah sedemikian rupa sehingga berpadu harmonis dengan pedasnya cabai dan gurihnya ikan teri atau udang kering.',
+                    funFact: 'Dalam bahasa lokal Flores, Rumpu Rampe bermakna "bermacam-macam" atau "campuran", mencerminkan keberagaman sayuran di dalamnya.'
+                }
+            ],
+            senjata: [
+                {
+                    id: 'sundu',
+                    title: 'Sundu / Surik',
+                    origin: 'Pulau Timor & Belu',
+                    tag: 'Senjata Sakral & Kehormatan',
+                    photo: realPhotos.senjataSurik,
+                    summary: 'Senjata tajam berbentuk pedang atau keris lurus khas masyarakat Timor yang dianggap memiliki nilai magis dan sakral.',
+                    details: 'Sundu (keris Timor) dan Surik (pedang khas Belu/Tetun) tidak digunakan sembarangan. Senjata ini diwariskan turun-temurun sebagai pusaka keluarga, dipakai oleh panglima adat (Meo) saat ritual penyambutan tamu agung serta dalam tarian perang Likurai.',
+                    funFact: 'Gagang Sundu sering dihiasi ukiran halus dan rumbai bulu kuda atau kambing sebagai simbol keberanian.'
+                },
+                {
+                    id: 'kabeala',
+                    title: 'Parang Sumba (Kabeala)',
+                    origin: 'Pulau Sumba',
+                    tag: 'Simbol Kejantanan & Adat',
+                    photo: realPhotos.parangKabeala,
+                    summary: 'Parang panjang berbilah lebar di ujung dengan sarung kayu dan gagang bertanduk yang diselipkan di pinggang pria Sumba.',
+                    details: 'Bagi pria Sumba, Kabeala adalah bagian tak terpisahkan dari busana adat bersama kain Hinggi. Kabeala digunakan untuk membuka lahan, melindungi diri, serta menjadi perlengkapan penting dalam upacara adat dan tarian Kabokang.',
+                    funFact: 'Posisi menyelipkan Kabeala di sisi kiri pinggang menunjukkan kesiapsiagaan sekaligus tata krama adat.'
+                },
+                {
+                    id: 'dopi',
+                    title: 'Dopi & Larik (Perisai & Cambuk Caci)',
+                    origin: 'Manggarai, Flores',
+                    tag: 'Ritual Tari Caci',
+                    photo: realPhotos.dopiLarik,
+                    summary: 'Perisai bundar dari kulit kerbau keras (Dopi) dan cambuk rotan berlapis kulit (Larik) dalam adu ketangkasan Caci.',
+                    details: 'Dalam tradisi Caci (tari perang tanding satu lawan satu di Manggarai), penangkis menggunakan perisai Dopi untuk menangkis lecutan Larik dari pemukul. Tradisi ini bukan ajang permusuhan, melainkan wujud sportivitas, keberanian, dan syukur atas panen.',
+                    funFact: 'Caci berasal dari kata "Ca" (satu) dan "Ci" (uji), yang berarti ujian ketangkasan satu lawan satu.'
+                },
+                {
+                    id: 'busualor',
+                    title: 'Busu & Panah Tradisional Alor',
+                    origin: 'Kepulauan Alor',
+                    tag: 'Senjata Berburu & Pertahanan',
+                    photo: realPhotos.busurAlor,
+                    summary: 'Busur dari bambu pilihan dan anak panah berujung logam atau bambu runcing khas masyarakat pedalaman Alor.',
+                    details: 'Masyarakat Alor dikenal sebagai pemanah ulung yang menggunakan busur (Busu) untuk berburu di hutan maupun mempertahankan wilayah kampung di masa lampau. Kini busur dan panah digunakan dalam tarian perang tradisional Lego-Lego.',
+                    funFact: 'Tali busur tradisional Alor dibuat dari irisan kulit bambu tua yang sangat lentur dan kuat.'
+                }
+            ],
+            cerita: [
+                {
+                    id: 'suriikun',
+                    title: 'Suri Ikun dan Dua Burung',
+                    origin: 'Kabupaten Belu, Pulau Timor',
+                    tag: 'Cerita Rakyat Populer',
+                    photo: realPhotos.ceritaBelu,
+                    summary: 'Kisah anak bungsu yang dikhianati kakak-kakaknya, namun diselamatkan dua ekor burung ajaib hingga menjadi raja bijaksana.',
+                    story: [
+                        'Dahulu kala di Timor, hiduplah sepasang suami istri bersama tujuh orang anak laki-laki mereka. Anak bungsu bernama Suri Ikun dikenal sangat rajin, jujur, dan disayangi orang tuanya, sehingga membuat keenam kakaknya merasa iri hati.',
+                        'Suatu hari saat berburu di hutan, kakak-kakaknya menjebak Suri Ikun dan menjatuhkannya ke dalam sebuah gua yang dalam dan gelap, lalu meninggalkannya sendirian.',
+                        'Di dalam gua, Suri Ikun bertemu dengan dua ekor burung raksasa yang baik hati. Kedua burung itu merawat Suri Ikun, memberinya makan, dan mengajarinya berbagai kebijaksanaan hingga ia tumbuh menjadi pemuda gagah dan cerdas.',
+                        'Setelah dewasa, kedua burung tersebut membawa Suri Ikun terbang keluar dari gua menuju sebuah kerajaan. Berkat kebijaksanaan dan budi pekertinya, Suri Ikun diangkat menjadi raja yang adil. Ketika kakak-kakaknya datang meminta ampun saat musim kelaparan melanda, Suri Ikun memaafkan mereka dengan tulus.'
+                    ],
+                    moral: 'Ketulusan hati, kesabaran, dan sifat pemaaf akan selalu mengalahkan rasa iri dengki serta membawa kemuliaan.'
+                },
+                {
+                    id: 'putrinaga',
+                    title: 'Asal-Usul Komodo (Legenda Putri Naga)',
+                    origin: 'Manggarai, Flores Barat',
+                    tag: 'Legenda Persaudaraan Alam',
+                    photo: realPhotos.komodo,
+                    summary: 'Kisah lahirnya bayi kembar manusia dan kadal raksasa (Ora) yang menjadi dasar harmoni masyarakat Komodo dengan satwa purba.',
+                    story: [
+                        'Alkisah, seorang pemuda bernama Majo menikah dengan seorang putri cantik jelmaan naga bernama Putri Naga. Tak lama kemudian, Putri Naga melahirkan sepasang bayi kembar yang sangat berbeda wujudnya.',
+                        'Bayi pertama berwujud manusia laki-laki yang tampan dan diberi nama Gerong, sedangkan bayi kedua berwujud kadal raksasa betina yang diberi nama Ora.',
+                        'Gerong tumbuh besar di desa bersama manusia, sementara Ora hidup di hutan dan perbukitan Pulau Komodo. Suatu hari saat berburu rusa di hutan, Gerong hampir menombak seekor kadal raksasa.',
+                        'Tiba-tiba Putri Naga muncul dan menjelaskan bahwa kadal raksasa itu adalah Ora, saudara kembarnya sendiri. Sejak saat itu, masyarakat Pulau Komodo bersumpah untuk tidak menyakiti Komodo (Ora) karena mereka adalah saudara sekandung.'
+                    ],
+                    moral: 'Manusia dan alam semesta adalah saudara yang harus saling menghormati, menjaga, dan hidup berdampingan secara harmonis.'
+                },
+                {
+                    id: 'asalusulkelimutu',
+                    title: 'Legenda Danau Tiga Warna Kelimutu',
+                    origin: 'Suku Lio, Kabupaten Ende (Flores)',
+                    tag: 'Mitos Penjaga Jiwa',
+                    photo: realPhotos.kelimutu,
+                    summary: 'Pertarungan antara kebaikan dan kejahatan yang membentuk tiga kawah danau sebagai tempat berpulangnya arwah manusia.',
+                    story: [
+                        'Pada zaman dahulu di puncak Gunung Kelimutu, berkuasa dua orang sakti bernama Ata Bupu yang berhati mulia dan Ata Polo yang gemar menyihir serta memangsa manusia.',
+                        'Suatu ketika, dua anak yatim piatu bernama Koo Fai dan Nuwa Muri meminta perlindungan kepada Ata Bupu karena dikejar oleh Ata Polo yang kejam.',
+                        'Ata Polo murka dan menyerang gunung tersebut, namun kesaktian bumi menelan mereka semua ke dalam perut Gunung Kelimutu. Dari peristiwa itu terbentuklah tiga kawah danau yang berdampingan.',
+                        'Masyarakat Lio percaya bahwa kawah pertama menjadi tempat arwah orang tua yang bijak (Tiwu Ata Mbupu), kawah kedua untuk muda-mudi (Tiwu Nuwa Muri Koo Fai), dan kawah terpisah untuk jiwa yang berbuat jahat (Tiwu Ata Polo).'
+                    ],
+                    moral: 'Setiap perbuatan baik maupun buruk di dunia akan mendapatkan balasannya yang setimpal.'
+                },
+                {
+                    id: 'asalsasando',
+                    title: 'Legenda Sangguana & Asal-Usul Sasando',
+                    origin: 'Pulau Rote',
+                    tag: 'Kisah Kreativitas & Cinta',
+                    photo: realPhotos.sasando,
+                    summary: 'Kisah pemuda terdampar di Pulau Ndana yang menciptakan alat musik merdu dari daun lontar untuk memikat putri raja.',
+                    story: [
+                        'Seorang pemuda bernama Sangguana terdampar di Pulau Ndana setelah perahunya dihantam badai. Ia ditemukan oleh penduduk dan dibawa menghadap raja setempat.',
+                        'Putri raja terpikat oleh ketampanan dan kebaikan Sangguana, namun sang raja mengajukan syarat berat: Sangguana harus menciptakan sebuah alat musik yang belum pernah ada sebelumnya dengan suara paling merdu.',
+                        'Dalam tidurnya, Sangguana bermimpi memainkan alat musik indah yang terbuat dari daun lontar dan bambu. Setelah terbangun, ia segera merangkai anyaman daun lontar (haik) yang dipadukan dengan bambu berdawai.',
+                        'Saat dipetik, alunan nada "Sari Sandu" memukau seluruh istana hingga raja merestui pernikahan mereka. Alat musik itulah yang kini dikenal sebagai Sasando.'
+                    ],
+                    moral: 'Ketekunan, kreativitas, dan ketenangan hati mampu mengubah rintangan berat menjadi karya yang indah.'
+                }
+            ]
+        };
+
+        // ==========================================
+        // 3. BANK SOAL KUIS INTERAKTIF (3 LEVEL + FOTO ASLI)
+        // ==========================================
+        const quizBank = {
+            easy: [
+                {
+                    q: 'Apa kepanjangan dari akronim "Flobamora" yang menjadi julukan Provinsi Nusa Tenggara Timur?',
+                    options: ['Flores, Sumba, Timor, dan Alor', 'Flores, Bajawa, Maumere, dan Rote', 'Flores, Sabu, Manggarai, dan Ende', 'Flores, Larantuka, Bima, dan Alor'],
+                    answer: 0,
+                    explanation: 'Flobamora merupakan singkatan dari empat gugusan pulau utama di NTT: Flores, Sumba, Timor, dan Alor.'
+                },
+                {
+                    q: 'Perhatikan foto asli di atas! Apa nama alat musik petik tradisional asal Pulau Rote yang memiliki wadah resonansi dari daun lontar ini?',
+                    photo: realPhotos.sasando,
+                    options: ['Heo', 'Sasando', 'Foy Doa', 'Moko'],
+                    answer: 1,
+                    explanation: 'Sasando berasal dari Pulau Rote dan menggunakan wadah resonansi berbentuk kipas dari daun lontar yang disebut Haik.'
+                },
+                {
+                    q: 'Di kota manakah letak ibu kota Provinsi Nusa Tenggara Timur?',
+                    options: ['Labuan Bajo', 'Maumere', 'Kupang', 'Ende'],
+                    answer: 2,
+                    explanation: 'Kota Kupang yang terletak di ujung barat Pulau Timor merupakan ibu kota Provinsi NTT.'
+                },
+                {
+                    q: 'Perhatikan foto asli destinasi wisata di atas! Pantai ikonik di kawasan Taman Nasional Komodo yang memiliki pasir berwarna merah muda disebut...',
+                    photo: realPhotos.pinkBeach,
+                    options: ['Pantai Walakiri', 'Pink Beach', 'Pantai Lasiana', 'Pantai Oesapa'],
+                    answer: 1,
+                    explanation: 'Pink Beach (Pantai Merah Muda) terkenal karena pasir merah mudanya yang berasal dari pecahan karang merah Foraminifera.'
+                },
+                {
+                    q: 'Kadal purba raksasa terbesar di dunia yang hanya hidup secara alami di NTT adalah...',
+                    photo: realPhotos.komodo,
+                    options: ['Biawak Air', 'Iguana Laut', 'Komodo', 'Soa-soa'],
+                    answer: 2,
+                    explanation: 'Komodo (Varanus komodoensis) adalah kadal purba terbesar di dunia yang habitat aslinya berada di Taman Nasional Komodo, NTT.'
+                },
+                {
+                    q: 'Perhatikan foto perkampungan adat di atas! Apa nama rumah adat berbentuk kerucut ikonik di Desa Adat Wae Rebo, Manggarai?',
+                    photo: realPhotos.waeRebo,
+                    options: ['Uma Kbubu', 'Mbaru Niang', 'Uma Bokulu', 'Ammu Hawu'],
+                    answer: 1,
+                    explanation: 'Mbaru Niang adalah rumah adat kerucut 5 tingkat di Wae Rebo yang terbuat dari kayu dan atap ijuk/daun lontar.'
+                },
+                {
+                    q: 'Hidangan daging asap khas Timor/Kupang yang diasapi menggunakan bara kayu kosambi adalah...',
+                    photo: realPhotos.seiSapi,
+                    options: ['Rendang', 'Se’i', 'Kolo', 'Jawada'],
+                    answer: 1,
+                    explanation: 'Se’i adalah daging sapi atau babi yang diiris memanjang dan diasapi menggunakan kayu dan daun kosambi.'
+                },
+                {
+                    q: 'Topi tradisional khas suku Rote yang memiliki bentuk ujung menjulang seperti cula/antena disebut...',
+                    photo: realPhotos.tiilangga,
+                    options: ['Destar', 'Sapu', 'Ti’i Langga', 'Blangkon'],
+                    answer: 2,
+                    explanation: 'Ti’i Langga adalah topi anyaman daun lontar khas Pulau Rote yang melambangkan kewibawaan.'
+                }
+            ],
+            medium: [
+                {
+                    q: 'Alat musik tradisional suku Dawan (Timor) yang dimainkan dengan cara digesek menggunakan senar dari ekor kuda adalah...',
+                    options: ['Sasando', 'Heo', 'Foy Doa', 'Gong Waning'],
+                    answer: 1,
+                    explanation: 'Heo adalah alat musik gesek tradisional suku Dawan dari Pulau Timor yang senarnya terbuat dari rambut ekor kuda.'
+                },
+                {
+                    q: 'Dari manakah asal warna merah muda pada pasir di Pink Beach Pulau Komodo?',
+                    photo: realPhotos.pinkBeach,
+                    options: ['Pantulan cahaya matahari senja', 'Organisme mikroskopis Foraminifera pembentuk karang merah', 'Endapan tanah liat gunung berapi', 'Lumut laut berwarna merah'],
+                    answer: 1,
+                    explanation: 'Foraminifera memproduksi pigmen merah pada terumbu karang; serpihan karang merah tersebut bercampur dengan pasir putih pantai.'
+                },
+                {
+                    q: 'Dalam cerita rakyat Belu (Timor), siapakah yang menyelamatkan dan membesarkan Suri Ikun saat dibuang ke dalam gua oleh kakak-kakaknya?',
+                    options: ['Seekor Naga Putih', 'Dua ekor burung perkasa', 'Kakek penjaga hutan', 'Rusa bertanduk emas'],
+                    answer: 1,
+                    explanation: 'Suri Ikun diselamatkan, dirawat, dan diajari kebijaksanaan oleh dua ekor burung perkasa di dalam gua.'
+                },
+                {
+                    q: 'Perhatikan foto asli reptil endemik NTT di atas! Ular berbisa kepulauan Sunda Kecil yang terkenal karena warna biru pirusnya adalah...',
+                    photo: realPhotos.viperBiru,
+                    options: ['Ular Kobra Jawa', 'Ular Viper Biru (Trimeresurus insularis)', 'Ular Sanca Hijau', 'Ular Welang'],
+                    answer: 1,
+                    explanation: 'Trimeresurus insularis atau Beludak Pulau Sunda di kawasan Komodo dan NTT terkenal karena warna biru cyan/pirus yang sangat mencolok.'
+                },
+                {
+                    q: 'Perhatikan foto asli danau kawah di Kabupaten Ende, Pulau Flores di atas! Apa nama keajaiban alam ini?',
+                    photo: realPhotos.kelimutu,
+                    options: ['Danau Ranamese', 'Danau Kelimutu', 'Danau Weekuri', 'Danau Nefokou'],
+                    answer: 1,
+                    explanation: 'Danau Kelimutu memiliki tiga kawah dengan warna berbeda yang sering berubah akibat aktivitas mineral vulkanik.'
+                },
+                {
+                    q: 'Kain tenun tradisional khas Manggarai yang berwarna dasar hitam dengan motif sulaman warna-warni disebut...',
+                    photo: realPhotos.songkeManggarai,
+                    options: ['Hinggi', 'Songke', 'Higi Huri', 'Beti'],
+                    answer: 1,
+                    explanation: 'Songke adalah kain tenun khas Manggarai berwarna dasar hitam yang melambangkan keagungan dan kesuburan tanah.'
+                },
+                {
+                    q: 'Kue tradisional khas Flores Timur dan Alor yang renyah dan bentuknya menyerupai untaian rambut keemasan adalah...',
+                    options: ['Jagung Bose', 'Catemak', 'Jawada', 'Kolo'],
+                    answer: 2,
+                    explanation: 'Jawada (Kue Rambut) dibuat dari adonan tepung beras dan gula aren yang dikucurkan melalui batok kelapa berlubang ke minyak panas.'
+                },
+                {
+                    q: 'Perhatikan foto rumah bulat di Desa Boti, Pulau Timor di atas! Apa nama rumah adat suku Dawan ini?',
+                    photo: realPhotos.umaKbubu,
+                    options: ['Uma Kbubu', 'Mbaru Niang', 'Sao Ria', 'Ammu Hawu'],
+                    answer: 0,
+                    explanation: 'Uma Kbubu didesain bulat tanpa sudut dengan pintu rendah dan atap jerami menjuntai untuk menjaga kehangatan di pegunungan Timor.'
+                }
+            ],
+            hard: [
+                {
+                    q: 'Dalam kepercayaan suku Lio, apa nama kawah Danau Kelimutu yang dipercaya sebagai tempat berpulangnya arwah orang tua yang bijaksana?',
+                    photo: realPhotos.kelimutu,
+                    options: ['Tiwu Ata Polo', 'Tiwu Nuwa Muri Koo Fai', 'Tiwu Ata Mbupu', 'Tiwu Ko’o Fai'],
+                    answer: 2,
+                    explanation: 'Tiwu Ata Mbupu adalah danau untuk arwah orang tua, Tiwu Nuwa Muri Koo Fai untuk muda-mudi, dan Tiwu Ata Polo untuk jiwa yang berbuat jahat.'
+                },
+                {
+                    q: 'Pada rumah adat Mbaru Niang di Wae Rebo, tingkatan paling atas (lantai ke-5) yang dianggap paling sakral untuk sesajen leluhur disebut...',
+                    photo: realPhotos.waeRebo,
+                    options: ['Lutur', 'Lobo', 'Hekang Kode', 'Lempa Rae'],
+                    answer: 2,
+                    explanation: 'Hekang Kode adalah tingkat kelima (paling atas) di Mbaru Niang yang dikhususkan sebagai tempat persembahan sakral bagi leluhur.'
+                },
+                {
+                    q: 'Dalam legenda masyarakat Pulau Komodo, siapakah nama saudara kembar manusia dari "Ora" (Komodo) yang dilahirkan oleh Putri Naga?',
+                    options: ['Sangguana', 'Gerong', 'Suri Ikun', 'Mosalaki'],
+                    answer: 1,
+                    explanation: 'Putri Naga melahirkan bayi kembar: bayi manusia bernama Gerong dan bayi kadal raksasa bernama Ora (Komodo).'
+                },
+                {
+                    q: 'Nekara perunggu kuno peninggalan zaman logam di Kepulauan Alor yang juga berfungsi sebagai maskawin (belis) bernilai tinggi adalah...',
+                    options: ['Foy Doa', 'Moko', 'Mamuli', 'Senda'],
+                    answer: 1,
+                    explanation: 'Moko adalah genderang perunggu kuno dari Alor yang berfungsi sebagai instrumen upacara sekaligus maskawin adat.'
+                },
+                {
+                    q: 'Apa nama perisai tradisional dari kulit kerbau dan cambuk rotan yang digunakan dalam ritual adu ketangkasan Tari Caci di Manggarai?',
+                    photo: realPhotos.songkeManggarai,
+                    options: ['Sundu dan Surik', 'Dopi dan Larik', 'Kabeala dan Busu', 'Aluk dan Pilu'],
+                    answer: 1,
+                    explanation: 'Dalam tradisi Caci, pemain menggunakan perisai Dopi untuk menangkis lecutan cambuk Larik.'
+                },
+                {
+                    q: 'Bunga apakah pada foto di atas yang dijuluki "Bunga Natal" di Kota Kupang karena bermekaran merah menyala setiap akhir tahun?',
+                    photo: realPhotos.bungaSepe,
+                    options: ['Bunga Cendana', 'Bunga Sepe (Flamboyan)', 'Bunga Edelweis Flores', 'Bunga Lontar'],
+                    answer: 1,
+                    explanation: 'Bunga Sepe (Delonix regia / Flamboyan) menghiasi Kota Kupang dengan warna merah jingga menyala menjelang Natal.'
+                },
+                {
+                    q: 'Rumah adat masyarakat Pulau Sabu yang struktur rangkanya menyerupai bentuk perahu terbalik sebagai simbol leluhur pelaut disebut...',
+                    options: ['Sao Ria', 'Ammu Hawu', 'Uma Mbatangu', 'Lopo'],
+                    answer: 1,
+                    explanation: 'Ammu Hawu adalah rumah adat Pulau Sabu yang memiliki arsitektur menyerupai lambung perahu terbalik.'
+                },
+                {
+                    q: 'Apa nama ilmiah dari burung endemik pada foto di atas (Kakatua Kecil Jambul Kuning) yang dilindungi di Taman Nasional Komodo dan Sumba?',
+                    photo: realPhotos.kakatua,
+                    options: ['Varanus komodoensis', 'Cacatua sulphurea', 'Santalum album', 'Trimeresurus insularis'],
+                    answer: 1,
+                    explanation: 'Cacatua sulphurea adalah nama ilmiah Kakatua Kecil Jambul Kuning yang berstatus kritis terancam punah.'
+                }
+            ]
+        };
+
+        // ==========================================
+        // 4. STATE NAVIGASI & AUDIO SASANDO
+        // ==========================================
+        const menuItems = [
+            { id: 'beranda', label: 'Letak & Keunikan', icon: '🧭' },
+            { id: 'pakaian', label: 'Pakaian Adat', icon: '👘' },
+            { id: 'musik', label: 'Alat Musik', icon: '🎶' },
+            { id: 'alam', label: 'Keindahan Alam', icon: '🏝️' },
+            { id: 'florafauna', label: 'Flora & Fauna', icon: '🦎' },
+            { id: 'rumah', label: 'Rumah Adat', icon: '🛖' },
+            { id: 'makanan', label: 'Makanan Khas', icon: '🍖' },
+            { id: 'senjata', label: 'Senjata Adat', icon: '⚔️' },
+            { id: 'cerita', label: 'Cerita Rakyat', icon: '📜' },
+            { id: 'kuis', label: 'Kuis Interaktif', icon: '🎮' }
+        ];
+
+        let currentSection = 'beranda';
+        let searchQuery = '';
+
+        // Audio Context untuk Simulasi Petik Dawai Sasando
+        let audioCtx = null;
+        function pluckSasandoString(freq, index, btnEl) {
+            try {
+                if (!audioCtx) {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                const now = audioCtx.currentTime;
+                const osc = audioCtx.createOscillator();
+                const oscHarmonic = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, now);
+
+                oscHarmonic.type = 'sine';
+                oscHarmonic.frequency.setValueAtTime(freq * 2, now);
+
+                gainNode.gain.setValueAtTime(0.001, now);
+                gainNode.gain.exponentialRampToValueAtTime(0.35, now + 0.02);
+                gainNode.gain.exponentialRampToValueAtTime(0.001, now + 1.6);
+
+                osc.connect(gainNode);
+                oscHarmonic.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+
+                osc.start(now);
+                oscHarmonic.start(now);
+                osc.stop(now + 1.65);
+                oscHarmonic.stop(now + 1.65);
+
+                if (btnEl) {
+                    btnEl.classList.remove('vibrate');
+                    void btnEl.offsetWidth;
+                    btnEl.classList.add('vibrate');
+                }
+            } catch (e) {
+                console.warn('Audio tidak didukung:', e);
+            }
+        }
+
+        // ==========================================
+        // 5. RENDER NAVIGASI & HALAMAN
+        // ==========================================
+        function renderNav() {
+            const nav = document.getElementById('mainNav');
+            nav.innerHTML = menuItems.map(item => {
+                const isActive = currentSection === item.id;
+                const isQuiz = item.id === 'kuis';
+                let btnClasses = '';
+
+                if (isQuiz) {
+                    btnClasses = isActive
+                        ? 'bg-ikat-saffron text-white ring-2 ring-ikat-maroon shadow-md'
+                        : 'bg-ikat-saffron/90 text-white hover:bg-ikat-saffron shadow-sm';
+                } else {
+                    btnClasses = isActive
+                        ? 'bg-ikat-maroon text-ikat-gold shadow-md'
+                        : 'bg-ikat-sand/70 text-ikat-earth hover:bg-ikat-gold/60';
+                }
+
+                return `
+                    <button onclick="switchSection('${item.id}')"
+                        class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 ${btnClasses}">
+                        <span>${item.icon}</span>
+                        <span>${item.label}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function switchSection(sectionId) {
+            currentSection = sectionId;
+            searchQuery = '';
+            renderNav();
+            renderContent();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderContent() {
+            const container = document.getElementById('appContainer');
+
+            if (currentSection === 'beranda') {
+                container.innerHTML = renderBeranda();
+            } else if (currentSection === 'kuis') {
+                initQuizUI();
+            } else {
+                container.innerHTML = renderCategoryPage(currentSection);
+            }
+        }
+
+        // ==========================================
+        // 6. HALAMAN BERANDA (LETAK & KEUNIKAN NTT + FOTO ASLI)
+        // ==========================================
+        function renderBeranda() {
+            return `
+                <!-- Hero Banner Diorama Visual Asli NTT -->
+                <section class="ikat-pattern-bg rounded-3xl p-6 sm:p-10 lg:p-12 text-ikat-cream shadow-xl border-2 border-ikat-gold/40 relative overflow-hidden mb-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                        <div class="lg:col-span-6 space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ikat-saffron/30 border border-ikat-gold/50 text-ikat-gold text-xs font-bold tracking-wider uppercase">
+                                <span>✨</span> Lorong Budaya Nusa Tenggara Timur
+                            </div>
+                            <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-ikat-gold leading-tight">
+                                Lorong Budaya Nusa Tenggara Timur
+                            </h2>
+                            <p class="text-sm sm:text-base text-ikat-cream/90 leading-relaxed">
+                                Membentang di bagian tenggara Nusantara, <strong>Nusa Tenggara Timur (NTT)</strong> adalah permata kepulauan yang memadukan keajaiban purba Taman Nasional Komodo, danau vulkanik tiga warna Kelimutu, alunan merdu Sasando dan Heo, hingga mahakarya tenun ikat yang mendunia.
+                            </p>
+                            <div class="flex flex-wrap gap-3 pt-2">
+                                <button onclick="switchSection('alam')" class="px-5 py-3 rounded-xl bg-ikat-saffron hover:bg-amber-600 text-white font-bold text-sm shadow-lg transition flex items-center gap-2">
+                                    <span>🏝️</span> Jelajahi Wisata & Budaya
+                                </button>
+                                <button onclick="switchSection('kuis')" class="px-5 py-3 rounded-xl bg-ikat-cream hover:bg-ikat-gold text-ikat-maroon font-bold text-sm shadow-lg transition flex items-center gap-2">
+                                    <span>🎮</span> Mainkan Kuis NTT (3 Level)
+                                </button>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-6">
+                            <div class="bg-ikat-cream/10 backdrop-blur-sm p-3 rounded-3xl border border-ikat-gold/40 shadow-2xl group">
+                                <div class="h-60 sm:h-72 rounded-2xl overflow-hidden relative">
+                                    ${renderRealPhoto(realPhotos.petaNTT, 'Panorama Kepulauan Nusa Tenggara Timur - Pulau Padar', 'w-full h-full object-cover', true)}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Galeri Mini Sorotan Visual Asli NTT -->
+                <section class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-10">
+                    ${[
+                        { photo: realPhotos.pinkBeach, title: 'Pink Beach', sub: 'Pulau Komodo • Pasir Merah Muda', target: 'alam' },
+                        { photo: realPhotos.komodo, title: 'Komodo', sub: 'Satwa Purba Endemik NTT', target: 'florafauna' },
+                        { photo: realPhotos.sasando, title: 'Sasando', sub: 'Alat Musik Petik Pulau Rote', target: 'musik' },
+                        { photo: realPhotos.waeRebo, title: 'Mbaru Niang', sub: 'Rumah Kerucut Desa Wae Rebo', target: 'rumah' }
+                    ].map(hl => `
+                        <button onclick="switchSection('${hl.target}')" class="group relative h-40 sm:h-48 rounded-2xl overflow-hidden border-2 border-ikat-gold/60 shadow-md text-left">
+                            ${renderRealPhoto(hl.photo, hl.title)}
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+                            <div class="absolute bottom-3 left-3 right-3">
+                                <div class="text-xs sm:text-sm font-extrabold text-ikat-gold">${hl.title}</div>
+                                <div class="text-[11px] text-white/90 line-clamp-1">${hl.sub} →</div>
+                            </div>
+                        </button>
+                    `).join('')}
+                </section>
+
+                <!-- Statistik Singkat -->
+                <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+                    <div class="bg-white rounded-2xl p-5 border border-ikat-gold/70 shadow-sm">
+                        <div class="text-2xl mb-1">🏛️</div>
+                        <div class="text-xs text-ikat-earth/65 font-semibold uppercase">Ibu Kota Provinsi</div>
+                        <div class="text-lg sm:text-xl font-extrabold text-ikat-maroon mt-0.5">Kota Kupang</div>
+                        <div class="text-xs text-ikat-earth/75 mt-1">Ujung barat Pulau Timor</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-ikat-gold/70 shadow-sm">
+                        <div class="text-2xl mb-1">🏝️</div>
+                        <div class="text-xs text-ikat-earth/65 font-semibold uppercase">Jumlah Pulau</div>
+                        <div class="text-lg sm:text-xl font-extrabold text-ikat-flores mt-0.5">1.192+ Pulau</div>
+                        <div class="text-xs text-ikat-earth/75 mt-1">±44 pulau berpenghuni</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-ikat-gold/70 shadow-sm">
+                        <div class="text-2xl mb-1">🗣️</div>
+                        <div class="text-xs text-ikat-earth/65 font-semibold uppercase">Keragaman Bahasa</div>
+                        <div class="text-lg sm:text-xl font-extrabold text-ikat-saffron mt-0.5">72+ Bahasa Daerah</div>
+                        <div class="text-xs text-ikat-earth/75 mt-1">Puluhan suku & sub-etnis</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border border-ikat-gold/70 shadow-sm">
+                        <div class="text-2xl mb-1">☀️</div>
+                        <div class="text-xs text-ikat-earth/65 font-semibold uppercase">Iklim Khas</div>
+                        <div class="text-lg sm:text-xl font-extrabold text-ikat-terracotta mt-0.5">Sabana Tropis</div>
+                        <div class="text-xs text-ikat-earth/75 mt-1">Musim kemarau lebih panjang</div>
+                    </div>
+                </section>
+
+                <!-- Letak Geografis & Batas Wilayah -->
+                <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-ikat-gold/80 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-ikat-flores/15 text-ikat-flores flex items-center justify-center text-xl">🧭</span>
+                            <h3 class="text-xl font-extrabold text-ikat-maroon">Letak Geografis & Batas Wilayah</h3>
+                        </div>
+                        <p class="text-sm text-ikat-earth/85 leading-relaxed mb-4">
+                            Provinsi Nusa Tenggara Timur terletak di bagian tenggara Kepulauan Indonesia pada koordinat <strong>8°–12° Lintang Selatan</strong> dan <strong>118°–125° Bujur Timur</strong>. Wilayahnya merupakan provinsi kepulauan yang dikelilingi perairan strategis:
+                        </p>
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex items-start gap-2.5 bg-ikat-sand/50 p-3 rounded-xl">
+                                <span class="font-bold text-ikat-flores">⬆️ Sebelah Utara:</span>
+                                <span>Laut Flores (berbatasan dengan Sulawesi Selatan)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 bg-ikat-sand/50 p-3 rounded-xl">
+                                <span class="font-bold text-ikat-flores">⬇️ Sebelah Selatan:</span>
+                                <span>Samudra Hindia (berhadapan langsung dengan Benua Australia)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 bg-ikat-sand/50 p-3 rounded-xl">
+                                <span class="font-bold text-ikat-flores">➡️ Sebelah Timur:</span>
+                                <span>Negara Timor Leste, Selat Ombai, dan Laut Banda (Maluku)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5 bg-ikat-sand/50 p-3 rounded-xl">
+                                <span class="font-bold text-ikat-flores">⬅️ Sebelah Barat:</span>
+                                <span>Selat Sape (berbatasan dengan Provinsi Nusa Tenggara Barat)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 border border-ikat-gold/80 shadow-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-ikat-saffron/15 text-ikat-saffron flex items-center justify-center text-xl">🌟</span>
+                            <h3 class="text-xl font-extrabold text-ikat-maroon">Keunikan Budaya & Alam NTT</h3>
+                        </div>
+                        <div class="space-y-3.5 text-sm text-ikat-earth/85 leading-relaxed">
+                            <div class="p-3.5 rounded-2xl border border-ikat-gold/60 bg-ikat-cream/60">
+                                <h4 class="font-bold text-ikat-maroon mb-1">1. Harmoni "Flobamora" & Keberagaman Suku</h4>
+                                <p>Dihuni oleh beragam suku seperti <strong>Manggarai, Ngada, Lio, Sikka, Lamaholot</strong> (Flores), <strong>Sumba</strong>, <strong>Dawan/Atoni & Tetun</strong> (Timor), <strong>Rote, Sabu,</strong> hingga <strong>Alor</strong> yang hidup rukun dalam semangat persaudaraan.</p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl border border-ikat-gold/60 bg-ikat-cream/60">
+                                <h4 class="font-bold text-ikat-maroon mb-1">2. Rumah Satu-Satunya Komodo di Bumi</h4>
+                                <p>Menjadi habitat alami <em>Varanus komodoensis</em> (kadal purba terbesar dunia) sekaligus menyimpan keajaiban geologi seperti Pink Beach dan Danau Kelimutu.</p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl border border-ikat-gold/60 bg-ikat-cream/60">
+                                <h4 class="font-bold text-ikat-maroon mb-1">3. Ibu Kota Tenun Ikat Nusantara</h4>
+                                <p>Setiap pulau dan kabupaten di NTT memiliki motif, filosofi, dan teknik pewarnaan alami kain tenun ikat yang berbeda dan diakui secara internasional.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Navigasi Cepat Semua Kategori -->
+                <section>
+                    <div class="flex items-center justify-between mb-5">
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-ikat-maroon">Eksplorasi Materi Budaya NTT</h3>
+                            <p class="text-xs sm:text-sm text-ikat-earth/75">Pilih topik di bawah ini untuk melihat foto asli, membaca materi lengkap & mencoba simulasi interaktif</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                        ${menuItems.filter(m => m.id !== 'beranda').map(m => `
+                            <button onclick="switchSection('${m.id}')" class="card-hover text-left bg-white p-5 rounded-2xl border border-ikat-gold/80 shadow-sm flex flex-col justify-between group">
+                                <div class="w-12 h-12 rounded-2xl bg-ikat-sand group-hover:bg-ikat-maroon group-hover:text-ikat-gold transition flex items-center justify-center text-2xl mb-3">
+                                    ${m.icon}
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-ikat-maroon group-hover:text-ikat-saffron transition text-base">${m.label}</h4>
+                                    <p class="text-xs text-ikat-earth/70 mt-1">Klik untuk membuka materi →</p>
+                                </div>
+                            </button>
+                        `).join('')}
+                    </div>
+                </section>
+            `;
+        }
+
+        // ==========================================
+        // 7. HALAMAN KATEGORI MATERI & SIMULATOR SASANDO
+        // ==========================================
+        const categoryMeta = {
+            pakaian: {
+                title: 'Pakaian Adat Nusa Tenggara Timur',
+                subtitle: 'Keindahan tenun ikat, filosofi motif leluhur, hingga topi ikonik Ti’i Langga dari berbagai pulau di NTT.',
+                badge: '👘 Busana & Tenun Tradisional'
+            },
+            musik: {
+                title: 'Alat Musik Tradisional NTT',
+                subtitle: 'Dari alunan merdu Sasando Rote, gesekan syahdu Heo Timor, suling kembar Foy Doa, hingga Moko perunggu Alor.',
+                badge: '🎶 Harmoni Nada Flobamora'
+            },
+            alam: {
+                title: 'Kekayaan & Keindahan Alam NTT',
+                subtitle: 'Pesona pasir merah muda Pink Beach, danau vulkanik Kelimutu, negeri di atas awan Wae Rebo, hingga sabana Sumba.',
+                badge: '🏝️ Destinasi Wisata Alam'
+            },
+            florafauna: {
+                title: 'Flora & Fauna Endemik / Khas NTT',
+                subtitle: 'Mengenal satwa purba Komodo, Ular Viper Biru yang eksotis, Kakatua Jambul Kuning, hingga Pohon Cendana dan Lontar.',
+                badge: '🦎 Keanekaragaman Hayati'
+            },
+            rumah: {
+                title: 'Rumah Adat Daerah NTT',
+                subtitle: 'Arsitektur vernakular penuh filosofi kosmologi, tahan gempa, dan selaras dengan alam kepulauan.',
+                badge: '🛖 Arsitektur Tradisional'
+            },
+            makanan: {
+                title: 'Makanan & Kuliner Khas NTT',
+                subtitle: 'Cita rasa autentik olahan asap Se’i, pangan lokal Jagung Bose, Catemak, nasi bambu Kolo, hingga kue Jawada.',
+                badge: '🍖 Gastronomi Flobamora'
+            },
+            senjata: {
+                title: 'Senjata Tradisional NTT',
+                subtitle: 'Simbol keberanian, kehormatan adat, dan perlengkapan ritual dalam tarian perang tradisional NTT.',
+                badge: '⚔️ Pusaka & Simbol Adat'
+            },
+            cerita: {
+                title: 'Cerita Rakyat & Legenda NTT',
+                subtitle: 'Kisah turun-temurun penuh nilai kebijaksanaan dari tanah Timor, Flores, hingga Pulau Rote.',
+                badge: '📜 Sastra Lisan & Moral'
+            }
+        };
+
+        function renderCategoryPage(catId) {
+            const meta = categoryMeta[catId];
+            const items = nttData[catId] || [];
+            const filtered = items.filter(item =>
+                item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                item.origin.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                item.summary.toLowerCase().includes(searchQuery.toLowerCase())
+            );
+
+            // Simulator Interaktif Sasando khusus di halaman Alat Musik
+            const sasandoSimulatorHTML = catId === 'musik' ? `
+                <div class="bg-gradient-to-r from-ikat-maroon via-[#7F1D1D] to-ikat-earth rounded-3xl p-6 sm:p-8 text-ikat-cream shadow-xl border-2 border-ikat-gold/60 mb-8">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                        <div class="lg:w-1/2 space-y-2">
+                            <span class="inline-block px-3 py-1 rounded-full bg-ikat-saffron text-white text-xs font-bold">🎵 Studio Virtual Interaktif</span>
+                            <h3 class="font-display text-2xl font-bold text-ikat-gold">Coba Petik Dawai Sasando!</h3>
+                            <p class="text-xs sm:text-sm text-ikat-cream/85 leading-relaxed">
+                                Sentuh atau klik tombol dawai di samping untuk mendengarkan simulasi resonansi nada pentatonis & diatonis khas Sasando Pulau Rote secara langsung.
+                            </p>
+                        </div>
+                        <div class="lg:w-1/2 bg-ikat-cream/10 backdrop-blur-sm p-4 rounded-2xl border border-ikat-gold/40">
+                            <div class="grid grid-cols-8 gap-2 text-center">
+                                ${[
+                                    { note: 'Do', freq: 261.63, label: 'C4' },
+                                    { note: 'Re', freq: 293.66, label: 'D4' },
+                                    { note: 'Mi', freq: 329.63, label: 'E4' },
+                                    { note: 'Fa', freq: 349.23, label: 'F4' },
+                                    { note: 'Sol', freq: 392.00, label: 'G4' },
+                                    { note: 'La', freq: 440.00, label: 'A4' },
+                                    { note: 'Si', freq: 493.88, label: 'B4' },
+                                    { note: 'Do’', freq: 523.25, label: 'C5' }
+                                ].map((s, idx) => `
+                                    <button onclick="pluckSasandoString(${s.freq}, ${idx}, this)"
+                                        class="group flex flex-col items-center justify-between py-3 px-1 rounded-xl bg-ikat-gold/20 hover:bg-ikat-saffron border border-ikat-gold/50 transition active:scale-95">
+                                        <span class="text-xs font-extrabold text-ikat-gold group-hover:text-white">${s.note}</span>
+                                        <div class="w-1 h-16 my-2 rounded-full bg-gradient-to-b from-white via-ikat-gold to-ikat-saffron shadow"></div>
+                                        <span class="text-[10px] text-ikat-cream/75">${s.label}</span>
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            ` : '';
+
+            return `
+                <!-- Header Kategori -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-ikat-gold/80 shadow-sm mb-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                        <div class="space-y-2 max-w-2xl">
+                            <span class="inline-block px-3 py-1 rounded-full bg-ikat-maroon/10 text-ikat-maroon text-xs font-bold">
+                                ${meta.badge}
+                            </span>
+                            <h2 class="font-display text-2xl sm:text-3xl font-black text-ikat-maroon">${meta.title}</h2>
+                            <p class="text-sm text-ikat-earth/80 leading-relaxed">${meta.subtitle}</p>
+                        </div>
+                        <!-- Pencarian Cepat -->
+                        <div class="w-full md:w-72">
+                            <div class="relative">
+                                <input type="text" value="${searchQuery}" oninput="handleSearch(this.value)"
+                                    placeholder="Cari daerah atau nama..."
+                                    class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-ikat-cream border border-ikat-gold focus:outline-none focus:ring-2 focus:ring-ikat-saffron text-sm">
+                                <span class="absolute left-3.5 top-2.5 text-ikat-earth/50">🔍</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                ${sasandoSimulatorHTML}
+
+                <!-- Grid Kartu Materi dengan Foto Visual Asli -->
+                ${filtered.length === 0 ? `
+                    <div class="text-center py-14 bg-white rounded-3xl border border-ikat-gold/60">
+                        <p class="text-3xl mb-2">🔎</p>
+                        <p class="font-bold text-ikat-maroon">Materi tidak ditemukan untuk kata kunci "${searchQuery}"</p>
+                        <button onclick="handleSearch('')" class="mt-3 px-4 py-2 rounded-xl bg-ikat-maroon text-white text-xs font-bold">Reset Pencarian</button>
+                    </div>
+                ` : `
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        ${filtered.map(item => `
+                            <article onclick="openDetailModal('${catId}', '${item.id}')"
+                                class="card-hover cursor-pointer bg-white rounded-3xl overflow-hidden border border-ikat-gold/80 shadow-sm flex flex-col justify-between group">
+                                <div>
+                                    <div class="h-52 relative overflow-hidden bg-ikat-sand">
+                                        ${renderRealPhoto(item.photo, item.title)}
+                                        <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-ikat-maroon/90 backdrop-blur-sm text-ikat-gold text-[11px] font-bold shadow z-10">
+                                            ${item.tag}
+                                        </span>
+                                    </div>
+                                    <!-- Keterangan / Info Gambar Wajib di Setiap Kartu -->
+                                    <div class="px-5 py-2.5 bg-ikat-sand/70 border-b border-ikat-gold/40 flex items-start gap-2">
+                                        <span class="text-xs shrink-0 mt-0.5">🖼️</span>
+                                        <p class="text-[11px] text-ikat-earth/85 leading-snug line-clamp-2">
+                                            <strong class="text-ikat-maroon">Info Gambar:</strong> ${item.photo.caption || item.summary}
+                                        </p>
+                                    </div>
+                                    <div class="p-6">
+                                        <div class="text-xs font-bold text-ikat-flores mb-1 flex items-center gap-1">
+                                            <span>📍</span> ${item.origin}
+                                        </div>
+                                        <h3 class="text-lg font-extrabold text-ikat-maroon group-hover:text-ikat-saffron transition mb-2">
+                                            ${item.title}
+                                        </h3>
+                                        <p class="text-sm text-ikat-earth/80 leading-relaxed line-clamp-3">
+                                            ${item.summary}
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="px-6 pb-5 pt-2 flex items-center justify-between border-t border-ikat-sand">
+                                    <span class="text-xs font-bold text-ikat-saffron group-hover:translate-x-1 transition inline-flex items-center gap-1">
+                                        ${catId === 'cerita' ? 'Baca Cerita Lengkap' : 'Lihat Detail & Info Gambar Lengkap'} →
+                                    </span>
+                                </div>
+                            </article>
+                        `).join('')}
+                    </div>
+                `}
+            `;
+        }
+
+        function handleSearch(val) {
+            searchQuery = val;
+            document.getElementById('appContainer').innerHTML = renderCategoryPage(currentSection);
+        }
+
+        // ==========================================
+        // 8. MODAL DETAIL INFORMASI LENGKAP (FOTO ASLI BESAR + INFO GAMBAR)
+        // ==========================================
+        function openDetailModal(catId, itemId) {
+            const item = (nttData[catId] || []).find(i => i.id === itemId);
+            if (!item) return;
+
+            const modal = document.getElementById('detailModal');
+            const body = document.getElementById('modalBody');
+
+            const modalImageBlock = `
+                <div class="rounded-2xl overflow-hidden shadow-md border border-ikat-gold/70 bg-ikat-sand">
+                    <div class="h-56 sm:h-72 w-full relative overflow-hidden">
+                        ${renderRealPhoto(item.photo, item.title)}
+                    </div>
+                    <div class="px-4 py-3 bg-ikat-sand/90 border-t border-ikat-gold/50 text-xs text-ikat-earth/90 leading-relaxed">
+                        <span class="font-extrabold text-ikat-maroon">🖼️ Keterangan Foto:</span> ${item.photo.caption || item.summary}
+                    </div>
+                </div>
+            `;
+
+            if (catId === 'cerita') {
+                body.innerHTML = `
+                    <div class="space-y-5">
+                        ${modalImageBlock}
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-ikat-maroon text-ikat-gold text-xs font-bold">${item.tag}</span>
+                                <span class="px-3 py-1 rounded-full bg-ikat-flores/15 text-ikat-flores text-xs font-bold">📍 ${item.origin}</span>
+                            </div>
+                            <h2 class="font-display text-2xl sm:text-3xl font-black text-ikat-maroon">${item.title}</h2>
+                        </div>
+                        <div class="space-y-3 text-sm sm:text-base text-ikat-earth/90 leading-relaxed bg-white p-5 rounded-2xl border border-ikat-gold/60">
+                            ${item.story.map(paragraf => `<p>${paragraf}</p>`).join('')}
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-ikat-saffron/20 to-ikat-gold/40 border border-ikat-saffron">
+                            <h4 class="font-extrabold text-ikat-maroon text-sm flex items-center gap-2 mb-1">
+                                <span>💡</span> Pesan Moral Cerita:
+                            </h4>
+                            <p class="text-sm text-ikat-earth font-medium">${item.moral}</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                body.innerHTML = `
+                    <div class="space-y-5">
+                        ${modalImageBlock}
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-ikat-maroon text-ikat-gold text-xs font-bold">${item.tag}</span>
+                                <span class="px-3 py-1 rounded-full bg-ikat-flores/15 text-ikat-flores text-xs font-bold">📍 ${item.origin}</span>
+                            </div>
+                            <h2 class="font-display text-2xl sm:text-3xl font-black text-ikat-maroon">${item.title}</h2>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-ikat-gold/60 space-y-3">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-ikat-earth/60">Penjelasan & Makna Budaya</h4>
+                            <p class="text-sm sm:text-base text-ikat-earth/90 leading-relaxed">${item.details}</p>
+                        </div>
+                        <div class="p-4 sm:p-5 rounded-2xl bg-ikat-flores/10 border border-ikat-flores/30">
+                            <h4 class="font-extrabold text-ikat-flores text-sm flex items-center gap-2 mb-1">
+                                <span>✨</span> Tahukah Kamu? (Fakta Menarik)
+                            </h4>
+                            <p class="text-sm text-ikat-earth/90 leading-relaxed">${item.funFact}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(e) {
+            if (e.target.id === 'detailModal') {
+                forceCloseModal();
+            }
+        }
+
+        function forceCloseModal() {
+            const modal = document.getElementById('detailModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // ==========================================
+        // 9. GAME KUIS INTERAKTIF NTT (EASY, MEDIUM, HARD)
+        // ==========================================
+        let quizState = {
+            level: null,
+            questions: [],
+            currentIndex: 0,
+            score: 0,
+            streak: 0,
+            maxStreak: 0,
+            answered: false,
+            selectedOption: null,
+            timer: 25,
+            timerInterval: null
+        };
+
+        function clearQuizTimer() {
+            if (quizState.timerInterval) {
+                clearInterval(quizState.timerInterval);
+                quizState.timerInterval = null;
+            }
+        }
+
+        function initQuizUI() {
+            clearQuizTimer();
+            const container = document.getElementById('appContainer');
+            container.innerHTML = `
+                <div class="max-w-4xl mx-auto">
+                    <!-- Header Kuis -->
+                    <div class="ikat-pattern-bg rounded-3xl p-6 sm:p-10 text-center text-ikat-cream shadow-xl border-2 border-ikat-gold/50 mb-8">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-ikat-saffron text-white text-xs font-bold uppercase tracking-wider mb-3">
+                            🎮 Tantangan Wawasan Lorong Budaya NTT
+                        </span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-black text-ikat-gold mb-3">
+                            Kuis Interaktif Budaya & Alam NTT
+                        </h2>
+                        <p class="text-sm sm:text-base text-ikat-cream/90 max-w-2xl mx-auto">
+                            Uji pengetahuanmu dengan soal bergambar visual asli seputar letak geografis, pakaian adat, alat musik Sasando & Heo, Pink Beach, Komodo, Viper Biru, rumah adat, kuliner, hingga cerita rakyat Suri Ikun!
+                        </p>
+                    </div>
+
+                    <!-- Pilihan Level Kesulitan -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Level Easy -->
+                        <div class="card-hover bg-white rounded-3xl p-6 border-2 border-emerald-600/30 shadow-md flex flex-col justify-between">
+                            <div>
+                                <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl mb-4">
+                                    🌱
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">LEVEL 1</span>
+                                <h3 class="text-2xl font-black text-ikat-maroon mt-2">EASY (Mudah)</h3>
+                                <p class="text-sm text-ikat-earth/75 mt-2 leading-relaxed">
+                                    Pertanyaan dasar & tebak foto asli ikon terkenal NTT seperti Sasando, Komodo, Pink Beach, Kupang, dan Se’i.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-ikat-sand">
+                                <div class="flex justify-between text-xs text-ikat-earth/70 font-semibold mb-3">
+                                    <span>📝 8 Soal</span>
+                                    <span>⏱️ 25 Detik/Soal</span>
+                                </div>
+                                <button onclick="startQuiz('easy')" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow transition">
+                                    Mulai Level Easy →
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Level Medium -->
+                        <div class="card-hover bg-white rounded-3xl p-6 border-2 border-ikat-saffron/50 shadow-md flex flex-col justify-between">
+                            <div>
+                                <div class="w-14 h-14 rounded-2xl bg-amber-100 text-ikat-saffron flex items-center justify-center text-3xl mb-4">
+                                    🔥
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold">LEVEL 2</span>
+                                <h3 class="text-2xl font-black text-ikat-maroon mt-2">MEDIUM (Sedang)</h3>
+                                <p class="text-sm text-ikat-earth/75 mt-2 leading-relaxed">
+                                    Menguji pemahaman lebih dalam tentang alat musik Heo, Ular Viper Biru, kain Songke, dan kisah Suri Ikun.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-ikat-sand">
+                                <div class="flex justify-between text-xs text-ikat-earth/70 font-semibold mb-3">
+                                    <span>📝 8 Soal</span>
+                                    <span>⏱️ 20 Detik/Soal</span>
+                                </div>
+                                <button onclick="startQuiz('medium')" class="w-full py-3 rounded-xl bg-ikat-saffron hover:bg-amber-600 text-white font-bold text-sm shadow transition">
+                                    Mulai Level Medium →
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Level Hard -->
+                        <div class="card-hover bg-white rounded-3xl p-6 border-2 border-ikat-terracotta/50 shadow-md flex flex-col justify-between">
+                            <div>
+                                <div class="w-14 h-14 rounded-2xl bg-red-100 text-ikat-terracotta flex items-center justify-center text-3xl mb-4">
+                                    👑
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-red-100 text-ikat-maroon text-xs font-extrabold">LEVEL 3</span>
+                                <h3 class="text-2xl font-black text-ikat-maroon mt-2">HARD (Sulit)</h3>
+                                <p class="text-sm text-ikat-earth/75 mt-2 leading-relaxed">
+                                    Tantangan tingkat tetua adat! Istilah lokal kawah Kelimutu, struktur Mbaru Niang, Moko Alor, hingga legenda Putri Naga.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-ikat-sand">
+                                <div class="flex justify-between text-xs text-ikat-earth/70 font-semibold mb-3">
+                                    <span>📝 8 Soal</span>
+                                    <span>⏱️ 15 Detik/Soal</span>
+                                </div>
+                                <button onclick="startQuiz('hard')" class="w-full py-3 rounded-xl bg-ikat-terracotta hover:bg-ikat-maroon text-white font-bold text-sm shadow transition">
+                                    Mulai Level Hard →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function startQuiz(level) {
+            clearQuizTimer();
+            const timeMap = { easy: 25, medium: 20, hard: 15 };
+            const shuffled = [...quizBank[level]].sort(() => Math.random() - 0.5);
+
+            quizState = {
+                level,
+                questions: shuffled,
+                currentIndex: 0,
+                score: 0,
+                streak: 0,
+                maxStreak: 0,
+                answered: false,
+                selectedOption: null,
+                timer: timeMap[level],
+                maxTime: timeMap[level],
+                timerInterval: null
+            };
+
+            renderQuizQuestion();
+            startQuestionTimer();
+        }
+
+        function startQuestionTimer() {
+            clearQuizTimer();
+            quizState.timer = quizState.maxTime;
+            quizState.timerInterval = setInterval(() => {
+                quizState.timer--;
+                const timerEl = document.getElementById('quizTimerText');
+                const barEl = document.getElementById('quizTimerBar');
+                if (timerEl) timerEl.textContent = `${quizState.timer}d`;
+                if (barEl) {
+                    const pct = Math.max(0, (quizState.timer / quizState.maxTime) * 100);
+                    barEl.style.width = `${pct}%`;
+                }
+
+                if (quizState.timer <= 0) {
+                    clearQuizTimer();
+                    if (!quizState.answered) {
+                        submitAnswer(-1);
+                    }
+                }
+            }, 1000);
+        }
+
+        function renderQuizQuestion() {
+            const container = document.getElementById('appContainer');
+            const qObj = quizState.questions[quizState.currentIndex];
+            const total = quizState.questions.length;
+            const progressPct = ((quizState.currentIndex + 1) / total) * 100;
+
+            const levelBadge = {
+                easy: { label: 'LEVEL EASY', color: 'bg-emerald-600' },
+                medium: { label: 'LEVEL MEDIUM', color: 'bg-ikat-saffron' },
+                hard: { label: 'LEVEL HARD', color: 'bg-ikat-terracotta' }
+            }[quizState.level];
+
+            const questionPhotoHTML = qObj.photo ? `
+                <div class="rounded-2xl overflow-hidden mb-5 border border-ikat-gold/60 shadow-sm bg-ikat-sand">
+                    <div class="h-48 sm:h-60 w-full relative overflow-hidden">
+                        ${renderRealPhoto(qObj.photo, 'Petunjuk Visual Kuis NTT')}
+                    </div>
+                    <div class="px-4 py-2 bg-ikat-sand/90 border-t border-ikat-gold/40 text-[11px] text-ikat-earth/85">
+                        🖼️ <strong>Petunjuk Visual (${qObj.photo.origin || 'NTT'}):</strong> Amati objek budaya/alam pada foto di atas.
+                    </div>
+                </div>
+            ` : '';
+
+            container.innerHTML = `
+                <div class="max-w-3xl mx-auto">
+                    <!-- Top Status Bar -->
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-ikat-gold/80 shadow-sm mb-6">
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                            <div class="flex items-center gap-2">
+                                <span class="px-3 py-1 rounded-full ${levelBadge.color} text-white text-xs font-extrabold">${levelBadge.label}</span>
+                                <span class="text-xs sm:text-sm font-bold text-ikat-maroon">Soal ${quizState.currentIndex + 1} dari ${total}</span>
+                            </div>
+                            <div class="flex items-center gap-4 text-xs sm:text-sm font-bold">
+                                <span class="text-ikat-saffron">🔥 Streak: ${quizState.streak}</span>
+                                <span class="text-ikat-flores">⭐ Skor: ${quizState.score}</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-ikat-maroon text-ikat-gold font-mono" id="quizTimerText">${quizState.timer}d</span>
+                            </div>
+                        </div>
+                        <div class="w-full h-2.5 bg-ikat-sand rounded-full overflow-hidden">
+                            <div class="h-full bg-ikat-maroon transition-all duration-300" style="width: ${progressPct}%"></div>
+                        </div>
+                        <div class="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden mt-1.5">
+                            <div id="quizTimerBar" class="h-full bg-ikat-saffron transition-all duration-1000 linear" style="width: ${(quizState.timer / quizState.maxTime) * 100}%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Kartu Pertanyaan -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-ikat-gold/80 shadow-lg">
+                        ${questionPhotoHTML}
+                        <h3 class="text-lg sm:text-xl font-extrabold text-ikat-earth leading-snug mb-6">
+                            ${qObj.q}
+                        </h3>
+
+                        <div class="space-y-3">
+                            ${qObj.options.map((opt, idx) => {
+                                const letters = ['A', 'B', 'C', 'D'];
+                                let btnStyle = 'bg-ikat-cream/70 hover:bg-ikat-gold/40 border-ikat-gold text-ikat-earth';
+
+                                if (quizState.answered) {
+                                    if (idx === qObj.answer) {
+                                        btnStyle = 'bg-emerald-600 border-emerald-700 text-white shadow-md';
+                                    } else if (idx === quizState.selectedOption) {
+                                        btnStyle = 'bg-red-600 border-red-700 text-white';
+                                    } else {
+                                        btnStyle = 'bg-gray-100 border-gray-200 text-gray-400 opacity-70';
+                                    }
+                                }
+
+                                return `
+                                    <button onclick="submitAnswer(${idx})" ${quizState.answered ? 'disabled' : ''}
+                                        class="w-full text-left p-4 rounded-2xl border-2 font-semibold text-sm sm:text-base transition flex items-center gap-3.5 ${btnStyle}">
+                                        <span class="w-8 h-8 rounded-xl flex items-center justify-center font-extrabold text-xs shrink-0 ${quizState.answered && idx === qObj.answer ? 'bg-white text-emerald-700' : 'bg-ikat-maroon/10 text-ikat-maroon'}">
+                                            ${letters[idx]}
+                                        </span>
+                                        <span>${opt}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        <!-- Umpan Balik Jawaban -->
+                        ${quizState.answered ? `
+                            <div class="mt-6 p-4 sm:p-5 rounded-2xl ${quizState.selectedOption === qObj.answer ? 'bg-emerald-50 border border-emerald-300' : 'bg-amber-50 border border-amber-300'}">
+                                <p class="font-extrabold text-sm mb-1 ${quizState.selectedOption === qObj.answer ? 'text-emerald-800' : 'text-ikat-maroon'}">
+                                    ${quizState.selectedOption === qObj.answer
+                                        ? '🎉 Jawaban Benar! Luar biasa!'
+                                        : quizState.selectedOption === -1
+                                            ? '⏰ Waktu Habis!'
+                                            : '💡 Kurang Tepat, Mari Belajar:'}
+                                </p>
+                                <p class="text-xs sm:text-sm text-ikat-earth/90 leading-relaxed">${qObj.explanation}</p>
+                            </div>
+
+                            <div class="mt-6 flex justify-between items-center">
+                                <button onclick="initQuizUI()" class="text-xs font-bold text-ikat-earth/60 hover:text-ikat-maroon">
+                                    ← Ganti Level
+                                </button>
+                                <button onclick="nextQuestion()" class="px-6 py-3 rounded-xl bg-ikat-maroon hover:bg-ikat-terracotta text-ikat-gold font-bold text-sm shadow-lg transition">
+                                    ${quizState.currentIndex + 1 < total ? 'Pertanyaan Berikutnya →' : 'Lihat Hasil & Gelar Budaya 🏆'}
+                                </button>
+                            </div>
+                        ` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        function submitAnswer(optionIdx) {
+            if (quizState.answered) return;
+            clearQuizTimer();
+
+            quizState.answered = true;
+            quizState.selectedOption = optionIdx;
+            const qObj = quizState.questions[quizState.currentIndex];
+
+            if (optionIdx === qObj.answer) {
+                const multiplier = { easy: 10, medium: 15, hard: 20 }[quizState.level];
+                const timeBonus = Math.ceil(quizState.timer / 3);
+                quizState.score += multiplier + timeBonus;
+                quizState.streak++;
+                if (quizState.streak > quizState.maxStreak) {
+                    quizState.maxStreak = quizState.streak;
+                }
+            } else {
+                quizState.streak = 0;
+            }
+
+            renderQuizQuestion();
+        }
+
+        function nextQuestion() {
+            if (quizState.currentIndex + 1 < quizState.questions.length) {
+                quizState.currentIndex++;
+                quizState.answered = false;
+                quizState.selectedOption = null;
+                renderQuizQuestion();
+                startQuestionTimer();
+            } else {
+                renderQuizResult();
+            }
+        }
+
+        function renderQuizResult() {
+            clearQuizTimer();
+            const container = document.getElementById('appContainer');
+            const totalQ = quizState.questions.length;
+            const maxPossible = totalQ * ({ easy: 18, medium: 22, hard: 25 }[quizState.level]);
+            const pct = Math.min(100, Math.round((quizState.score / maxPossible) * 100));
+
+            let badgeTitle = 'Penjelajah Pemula Lorong Budaya NTT';
+            let badgeIcon = '🧭';
+            let badgeDesc = 'Langkah awal yang bagus! Telusuri setiap sudut Lorong Budaya Nusa Tenggara Timur untuk memperkaya wawasanmu.';
+
+            if (pct >= 80) {
+                badgeTitle = 'Tetua Adat & Duta Lorong Budaya NTT';
+                badgeIcon = '👑';
+                badgeDesc = 'Luar biasa! Pemahamanmu tentang kekayaan alam dan tradisi Nusa Tenggara Timur sangat mendalam.';
+            } else if (pct >= 50) {
+                badgeTitle = 'Ksatria Penjaga Lorong Budaya NTT';
+                badgeIcon = '🛡️';
+                badgeDesc = 'Hebat! Kamu sudah mengenal banyak kekayaan budaya NTT. Coba tantang dirimu di level berikutnya!';
+            }
+
+            const nextLevelMap = { easy: 'medium', medium: 'hard', hard: null };
+            const nextLvl = nextLevelMap[quizState.level];
+
+            container.innerHTML = `
+                <div class="max-w-2xl mx-auto bg-white rounded-3xl overflow-hidden border-2 border-ikat-gold shadow-xl text-center">
+                    <div class="ikat-pattern-bg p-8 text-ikat-cream">
+                        <div class="w-20 h-20 rounded-full bg-ikat-gold text-4xl flex items-center justify-center mx-auto mb-4 shadow-lg border-4 border-ikat-saffron">
+                            ${badgeIcon}
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-ikat-saffron text-white text-xs font-bold uppercase">
+                            Selesai • Level ${quizState.level.toUpperCase()}
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-black text-ikat-gold mt-3">
+                            ${badgeTitle}
+                        </h2>
+                        <p class="text-sm text-ikat-cream/90 mt-2 max-w-md mx-auto">${badgeDesc}</p>
+                    </div>
+
+                    <div class="p-6 sm:p-8 space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl bg-ikat-cream border border-ikat-gold">
+                                <div class="text-xs font-bold text-ikat-earth/60 uppercase">Total Skor</div>
+                                <div class="text-3xl font-black text-ikat-maroon mt-1">${quizState.score}</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-ikat-cream border border-ikat-gold">
+                                <div class="text-xs font-bold text-ikat-earth/60 uppercase">Streak Terbaik</div>
+                                <div class="text-3xl font-black text-ikat-saffron mt-1">🔥 ${quizState.maxStreak}x</div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                            <button onclick="startQuiz('${quizState.level}')" class="px-5 py-3 rounded-xl bg-ikat-sand hover:bg-ikat-gold text-ikat-maroon font-bold text-sm transition">
+                                🔄 Ulangi Level Ini
+                            </button>
+                            ${nextLvl ? `
+                                <button onclick="startQuiz('${nextLvl}')" class="px-5 py-3 rounded-xl bg-ikat-saffron hover:bg-amber-600 text-white font-bold text-sm shadow transition">
+                                    🚀 Naik ke Level ${nextLvl.toUpperCase()}
+                                </button>
+                            ` : ''}
+                            <button onclick="initQuizUI()" class="px-5 py-3 rounded-xl bg-ikat-maroon hover:bg-ikat-terracotta text-ikat-gold font-bold text-sm transition">
+                                📋 Pilih Level Lain
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Inisialisasi Aplikasi saat Halaman Dimuat
+        window.addEventListener('DOMContentLoaded', () => {
+            renderNav();
+            renderContent();
+        });
+    </script>
+</body>
+</html>
